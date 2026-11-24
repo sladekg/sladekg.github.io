@@ -43,38 +43,42 @@
             "awards": 1,
             "impact": {
                 "value": null,
-                "description": "1st place at the MSOE AI Club Hacksgiving hackathon"
+                "description": "Field testing in the Domes showed the prototype was entertaining and informative for visitors."
             },
             "case_study": {
-                "context": "The Milwaukee Domes Alliance wanted to increase visitor engagement and revenue while supporting its upcoming renovation. Our team developed a concept during a 50-hour MSOE AI Club Hacksgiving hackathon.",
-                "my_role": "UX product designer and researcher; presenter.",
+                "context": "The Milwaukee Domes Alliance wanted to increase visitor engagement and revenue while supporting its upcoming renovation.",
+                "my_role": "UX product designer and researcher.",
                 "action": [
                     {
                         "action_title": "Stakeholder and visitor research",
-                        "action_description": "Interviewed the CEO and education director, reviewed the current website and planned changes, and identified visitor use cases and opportunities to support the Domes."
+                        "action_description": "I interviewed the CEO and the education director. I reviewed the current website and the changes they had planned. I identified visitor use cases and opportunities to support the Domes."
                     },
                     {
                         "action_title": "Concept design and prototyping",
-                        "action_description": "Sketched ideas in Microsoft Whiteboard and prototyped an AI-powered visitor experience in Figma, including Botanical Tales, Sip & Seek tours, and the Dome Detectives photo scavenger hunt."
+                        "action_description": "I sketched ideas in Microsoft Whiteboard and prototyped an AI-powered visitor experience in Figma. It includes Botanical Tales, Sip & Seek, and the Dome Detective photo scavenger hunt."
                     },
                     {
-                        "action_title": "Field testing and presentation",
-                        "action_description": "Field-tested the interactive concept at the Domes, handed it off to software engineers for implementation, and prepared and presented a proposal to stakeholders and judges."
+                        "action_title": "Field testing",
+                        "action_description": "We tested Dome Detective inside the Domes. The phone gave a plant clue, then asked the visitor to photograph the plant they found. I handed the prototype to software engineers for implementation."
                     }
                 ],
-                "result": "Field testing showed the concept worked as intended and was entertaining and informative for visitors. The team won first place in the Hacksgiving hackathon.",
-                "summary": "Prototyped and field-tested an AI-powered visitor experience designed to support engagement and revenue at the Milwaukee Domes Alliance."
+                "result": "A visitor picks a dome, listens to a plant story, hunts for a plant from a clue, or starts a tour after a cafe purchase. Field testing showed that the concept worked as intended and was entertaining and informative for visitors. We built the prototype in 50 hours at the MSOE AI Club Hacksgiving hackathon, and we won first place.",
+                "summary": "I designed a phone guide for visitors at the Milwaukee Domes. The alliance wanted more visitor engagement and more revenue while it prepared for a renovation. The guide offers Botanical Tales, a plant story read aloud, Sip & Seek after a cafe purchase, and Dome Detective, a photo hunt from a plant clue. We field-tested Dome Detective in the glass houses. Visitors found it entertaining and informative."
             },
             "story": {
-                "eyebrow": "Hacksgiving",
+                "eyebrow": "Milwaukee Domes",
                 "tldr": [
-                    "Prototyped and field-tested an AI-powered visitor experience designed to support engagement and revenue at the Milwaukee Domes Alliance.",
-                    "Field testing showed the concept worked as intended. The team won first place in the Hacksgiving hackathon."
+                    "I designed a phone guide for visitors at the Milwaukee Domes. The alliance wanted more visitor engagement and more revenue while it prepared for a renovation.",
+                    "The guide offers Botanical Tales, a plant story read aloud, Sip & Seek after a cafe purchase, and Dome Detective, a photo hunt from a plant clue. We field-tested Dome Detective in the glass houses. Visitors found it entertaining and informative."
                 ],
                 "facts": [
                     {
                         "label": "My role",
-                        "value": "UX product designer and researcher; presenter."
+                        "value": "UX product designer and researcher."
+                    },
+                    {
+                        "label": "Teammates",
+                        "value": "Alexander Lopez, Cade Rousseau, Mazen Hamid, Patrick Rafferty, Rossi Doyle, and Travis Jankowski."
                     },
                     {
                         "label": "Timeline",
@@ -82,16 +86,20 @@
                     },
                     {
                         "label": "Tools",
-                        "value": "Figma"
+                        "value": "Figma and Microsoft Whiteboard"
+                    },
+                    {
+                        "label": "Place",
+                        "value": "First place at the MSOE AI Club Hacksgiving hackathon"
                     }
                 ],
                 "sections": [
                     {
                         "id": "background",
                         "label": "Background",
-                        "title": "A weekend with the Domes",
+                        "title": "A phone guide for a visit",
                         "paragraphs": [
-                            "The Milwaukee Domes Alliance wanted support for an upcoming renovation. Our team developed a concept during a 50-hour MSOE AI Club Hacksgiving hackathon."
+                            "The Milwaukee Domes Alliance wanted more visitor engagement and more revenue while it prepared for a renovation. I designed a phone guide for people walking through the glass houses. We built the prototype in 50 hours at the MSOE AI Club Hacksgiving hackathon, and we won first place."
                         ]
                     },
                     {
@@ -109,11 +117,11 @@
                         "subsections": [
                             {
                                 "title": "Stakeholder and visitor research",
-                                "body": "Interviewed the CEO and education director, reviewed the current website and planned changes, and identified visitor use cases and opportunities to support the Domes."
+                                "body": "I interviewed the CEO and the education director. I reviewed the current website and the changes they had planned. I identified visitor use cases and opportunities to support the Domes."
                             },
                             {
                                 "title": "Concept design and prototyping",
-                                "body": "Sketched ideas in Microsoft Whiteboard and prototyped an AI-powered visitor experience in Figma, including Botanical Tales, Sip & Seek tours, and the Dome Detectives photo scavenger hunt."
+                                "body": "I sketched ideas in Microsoft Whiteboard and prototyped an AI-powered visitor experience in Figma. It includes Botanical Tales, Sip & Seek, and the Dome Detective photo scavenger hunt."
                             }
                         ]
                     },
@@ -137,7 +145,7 @@
                         ],
                         "paragraphs": [
                             "We tested Dome Detective in the Domes. The phone gave a plant clue, then asked for a photo of the plant that was found.",
-                            "After the test, the prototype went to software engineers, and the team presented the proposal to stakeholders and judges."
+                            "After the test, I handed the prototype to software engineers for implementation."
                         ]
                     },
                     {
@@ -159,22 +167,16 @@
                             }
                         ],
                         "paragraphs": [
-                            "The prototype combined Botanical Tales, Sip & Seek tours, and the Dome Detectives photo scavenger hunt.",
-                            "The home screen asks which dome to explore. Botanical Tales reads a plant story aloud. Dome Detective starts a plant identification. Sip & Seek starts after a cafe purchase, when the visitor scans a barcode."
+                            "The home screen asks which dome to explore. The choices are the Arid Dome, the Tropical Dome, and the Floral Dome.",
+                            "Botanical Tales reads a plant story aloud. Dome Detective starts a plant identification from a clue, then asks the visitor to photograph the plant they found. Sip & Seek starts after a cafe purchase, when the visitor scans a barcode."
                         ]
                     },
                     {
                         "id": "impact",
                         "label": "Impact",
-                        "title": "First place.",
+                        "title": "Entertaining and informative in the Domes",
                         "paragraphs": [
-                            "Field testing showed the concept worked as intended and was entertaining and informative for visitors. The team won first place in the Hacksgiving hackathon."
-                        ],
-                        "stats": [
-                            {
-                                "value": "1st",
-                                "label": "place at the MSOE AI Club Hacksgiving hackathon"
-                            }
+                            "Field testing showed the concept worked as intended. Visitors found Dome Detective entertaining and informative."
                         ]
                     }
                 ]
@@ -183,141 +185,232 @@
         {
             "title": "LS-ACT Excitation System Commissioning Application",
             "topics": [
-                "project_management",
                 "product_design",
-                "product_strategy",
-                "user_research",
-                "stakeholder_interviews",
-                "accessibility"
+                "user_research"
             ],
+            "cardImage": {
+                "src": "/images/ls-act/09-automatic-control.png",
+                "alt": "Automatic Control screen with Controls selected. A block diagram shows the 90D setpoint, under and over excitation limiters, proportional, integral, and derivative gains, and field current limits."
+            },
             "images": [
                 {
-                    "src": "/images/ls-act-1.png",
-                    "alt": "LS-ACT Excitation System Commissioning Application"
+                    "src": "/images/ls-act/01-login.png",
+                    "alt": "Login screen. The heading reads Welcome to the LS Advanced Commissioning Tool. An L&S logo sits beside Username and Password fields, with Login and Guest buttons."
                 },
                 {
-                    "src": "/images/ls-act-2.png",
-                    "alt": "LS-ACT Excitation System Commissioning Application"
+                    "src": "/images/ls-act/02-welcome.png",
+                    "alt": "Welcome screen for The Advanced Commissioning Tool, LS-ACT Version 2.0. A yellow panel has New Project and Open Project. The footer says Project Selected: LS ACT PROJECT, with a Continue button."
+                },
+                {
+                    "src": "/images/ls-act/03-metering.png",
+                    "alt": "Metering screen for AES-110, with User: Admin under the logo. The left list includes Calibration, Controls, Limiters, Protection, Configure I/O, and COMTRADE. The page shows AC Measurement, Generator, and DC Measurement fields. Scope and English buttons sit at the bottom of the list."
+                },
+                {
+                    "src": "/images/ls-act/04-control-selected.png",
+                    "alt": "Control Selected screen. AC Display lists real power, reactive power, voltage, current, frequency, power angle, and bus voltage. Sequence, DC Display, and Display Units panels sit below. The tabs include Metering, Field Flash, Control Selected, System Operation, APS Calibration, Auto Sync, and Load Sharing."
+                },
+                {
+                    "src": "/images/ls-act/05-capability-curve.png",
+                    "alt": "Capability Curve screen with Dynamic Test selected. Panels show AC, DC, Status, Limiters, and a key for heating limits and loss of field. Auto, Manual, Raise, and Lower buttons are grouped. The graph area is blank."
+                },
+                {
+                    "src": "/images/ls-act/06-system-alarms.png",
+                    "alt": "System Alarms screen with HM Test selected. Two columns list alarms, including limiter, bridge, field breaker, and license alarms. Each row has a green OK label."
+                },
+                {
+                    "src": "/images/ls-act/07-step-dynamic.png",
+                    "alt": "Step Dynamic Testing screen with Dynamic Test selected. It shows Step Test Automatic with Set 1 and Set 2 gains, Step Test Manual, Open Loop Test with On and Off, a metering panel, and Auto, Manual, Raise, and Lower controls."
+                },
+                {
+                    "src": "/images/ls-act/08-controls.png",
+                    "alt": "Controls screen with HM Test selected. It shows AC and DC values, protection and limiter lists, Start, Stop, Reset, Raise, Lower, Auto, and Manual buttons, and an indicators list."
+                },
+                {
+                    "src": "/images/ls-act/09-automatic-control.png",
+                    "alt": "Automatic Control screen with Controls selected. A block diagram shows the 90D setpoint, under and over excitation limiters, proportional, integral, and derivative gains, and field current limits."
+                },
+                {
+                    "src": "/images/ls-act/10-pss-2b.png",
+                    "alt": "PSS 2B screen with Calibration selected. A block diagram shows dw and Pe inputs, time-constant blocks, KFF, and an output with Vs Max and Vs Min. The tabs read Automatic Control, Manual Control, PFR and RPR, and PSS2B."
                 }
             ],
             "presentation": "",
             "awards": 0,
             "impact": {
-                "value": "50%",
-                "description": "less configuration time through my workflow redesigns"
+                "value": "3/10 to 8/10",
+                "description": "ease of configuration and usability, from user report. The previous software was 3/10. The new software was 8/10."
             },
             "case_study": {
-                "context": "L & S Electric needed a modern desktop app for configuring and controlling its AES-110 and AES-1100 hydro-electric power excitation systems. The users are electrical engineers and field technicians (both inside and outside of L & S Electric, Inc.) working live with power generation equipment, where a misread value or mis-click has drastic consequences. The app had to combine real-time metering, a multi-channel oscilloscope, COMTRADE fault-file analysis, synchroscope and capability curve displays, and automated control sequences.",
-                "my_role": "Lead User Experience Designer, Researcher, and Writer",
+                "context": "L & S Electric needed a modern desktop app for configuring and controlling its AES-110 and AES-1100 hydro power excitation systems. The users are electrical engineers and field technicians working live with power generation equipment, where a misread value or a mis-click has real consequences. The app combines real-time metering, a multi-channel oscilloscope, COMTRADE fault-file analysis, synchroscope and capability-curve displays, and automated control sequences. It is 110 pages. The app was meant to replace one legacy tool. It also ended up replacing the old scope and COMTRADE, which had been separate tools.",
+                "my_role": "Lead UX designer, researcher, and writer.",
                 "action": [
                     {
-                        "action_title": "Stakeholder Research",
-                        "action_description": "I ran working sessions with L & S electrical engineers to understand how they commission, tune, and troubleshoot excitation systems, and which readings they need side by side during each task. I also shadowed a technician through a commissioning workflow on the legacy tool."
+                        "action_title": "Stakeholder research",
+                        "action_description": "I held working sessions with L & S electrical engineers on how they commission, tune, and troubleshoot excitation systems, and which readings they need side by side. I shadowed 2 electrical engineers to see how they used the old legacy tool."
                     },
                     {
-                        "action_title": "Information Architecture",
-                        "action_description": "I organized screens into task-based modes (configuration, monitoring, control, fault analysis) so engineers could move between them without losing context. A/B testing with 4 to 5 engineers shaped the navigation."
+                        "action_title": "Information architecture",
+                        "action_description": "I organized 110 screens into task-based modes (configuration, monitoring, control, and fault analysis) so engineers could move between them without losing context. User research and A/B testing shaped the navigation."
                     },
                     {
-                        "action_title": "Interaction Design for High-Stakes Control",
-                        "action_description": "I designed the auto-control and sequence screens with clear state indicators, confirmation steps for irreversible commands, and consistent placement of critical readings while making sure to follow L & S's own accessibility and HMI standards."
+                        "action_title": "Interaction design for high-stakes control",
+                        "action_description": "I designed the auto-control and sequence screens with clear state indicators, confirmation steps for irreversible commands, and consistent placement of critical readings."
                     },
                     {
-                        "action_title": "Data Visualization",
-                        "action_description": "I designed the oscilloscope and COMTRADE views — channel toggles, zoom bands, and RMS/frequency/phase measurement readouts — so engineers could isolate a fault window quickly."
+                        "action_title": "Data visualization",
+                        "action_description": "I designed the oscilloscope and COMTRADE views with channel toggles, zoom bands, and RMS, frequency, and phase measurement readouts, so engineers could isolate a fault window quickly."
                     },
                     {
-                        "action_title": "Design System",
-                        "action_description": "I created a reusable component library (gauges, metering tiles, alarm states) that let development scale consistently."
+                        "action_title": "Design system",
+                        "action_description": "I made a reusable component library of gauges, metering tiles, and alarm states, so development could scale to 110 pages consistently."
                     },
                     {
                         "action_title": "Validation",
-                        "action_description": "I reviewed builds with engineers each iteration and refined layouts based on what they actually looked for first, conducting usability walkthroughs at roughly every two to four weeks. I also experimented with field testing during QA testing for AES-110s."
+                        "action_description": "I reviewed builds with the engineers each iteration and refined the layouts based on what they looked for first. I conducted usability walkthroughs every sprint or two. I saw the tool during quality assurance testing and high voltage product testing with the AES-110 exciters."
                     }
                 ],
-                "result": "One unified, scalable tool replaced several outdated tools for configuring, monitoring, and analyzing excitation systems. Configuration time decreased by about 50%. Engineers can analyze historical fault events in the same oscilloscope interface they use live, shortening root-cause analysis from hours to minutes. Consistent patterns across all pages reduce training time for new technicians and lower the risk of operator error on live equipment. The product gives L & S a modern, branded software experience to pair with their hardware in customer sales.",
-                "summary": "One unified tool replaced several outdated tools for configuring, monitoring, and analyzing excitation systems, and cut configuration time by about 50%."
+                "result": "The app is one tool for configuring, monitoring, and analyzing excitation systems. Engineers can analyze historical fault events in the same oscilloscope interface they use live. The patterns are consistent across 110 pages. Users reported 3/10 for ease of configuration and usability on the previous software, and 8/10 on the new software.",
+                "summary": "I designed a desktop app for L & S Electric so electrical engineers and field technicians can configure and control AES-110 and AES-1100 hydro power excitation systems. They work live with power generation equipment, where a misread value or a mis-click has real consequences. The app is one place to configure, monitor, and analyze those systems. Engineers can open a historical fault in the same oscilloscope they use on a live unit. Users reported the previous software was hard to configure and use, and the new software was much easier."
             },
             "story": {
                 "eyebrow": "L & S Electric",
                 "tldr": [
-                    "L & S Electric needed a modern desktop app for configuring and controlling its AES-110 and AES-1100 hydro-electric power excitation systems.",
-                    "One unified tool replaced several outdated tools, and configuration time decreased by about 50%."
+                    "I designed a desktop app for L & S Electric so electrical engineers and field technicians can configure and control AES-110 and AES-1100 hydro power excitation systems. They work live with power generation equipment, where a misread value or a mis-click has real consequences.",
+                    "The app is one place to configure, monitor, and analyze those systems. Engineers can open a historical fault in the same oscilloscope they use on a live unit. Users reported the previous software was hard to configure and use, and the new software was much easier."
                 ],
                 "facts": [
                     {
                         "label": "My role",
-                        "value": "Lead User Experience Designer, Researcher, and Writer"
+                        "value": "Lead UX designer, researcher, and writer."
+                    },
+                    {
+                        "label": "Design scope",
+                        "value": "Full design creativity within safety standards and L&S Electric, Inc.'s HMI standards."
+                    },
+                    {
+                        "label": "Sprint planning",
+                        "value": "I planned the sprints with the lead software engineer and the lead computer scientist."
+                    },
+                    {
+                        "label": "User manual",
+                        "value": "I wrote the entire user manual for operation."
+                    },
+                    {
+                        "label": "User research",
+                        "value": "I conducted all user research on my own."
                     }
                 ],
                 "sections": [
                     {
                         "id": "background",
                         "label": "Background",
-                        "title": "A tool for live power equipment",
+                        "title": "A desktop app for two excitation systems",
+                        "images": [
+                            {
+                                "src": "/images/ls-act/02-welcome.png",
+                                "alt": "Welcome screen for The Advanced Commissioning Tool, LS-ACT Version 2.0. A yellow panel has New Project and Open Project. The footer says Project Selected: LS ACT PROJECT, with a Continue button."
+                            }
+                        ],
                         "paragraphs": [
-                            "L & S Electric needed a modern desktop app for configuring and controlling its AES-110 and AES-1100 hydro-electric power excitation systems. The users are electrical engineers and field technicians, both inside and outside of L & S Electric, working live with power generation equipment.",
-                            "The app had to combine real-time metering, a multi-channel oscilloscope, COMTRADE fault-file analysis, synchroscope and capability curve displays, and automated control sequences."
+                            "L & S Electric needed a modern desktop app for configuring and controlling its AES-110 and AES-1100 hydro power excitation systems.",
+                            "The app combines real-time metering, a multi-channel oscilloscope, COMTRADE fault-file analysis, synchroscope and capability-curve displays, and automated control sequences. It is 110 pages.",
+                            "The app was meant to replace one legacy tool. It also ended up replacing the old scope and COMTRADE, which had been separate tools."
                         ]
                     },
                     {
                         "id": "problem",
                         "label": "Problem",
-                        "title": "A misread value has consequences",
+                        "title": "A misread value has real consequences",
                         "paragraphs": [
-                            "A misread value or a mis-click has drastic consequences when the equipment is live. The work replaced several outdated tools for configuring, monitoring, and analyzing excitation systems."
+                            "The users are electrical engineers and field technicians. They work live with power generation equipment, where a misread value or a mis-click has real consequences."
                         ]
                     },
                     {
                         "id": "process",
                         "label": "Process",
-                        "title": "Designed with the people who use it",
+                        "title": "From working sessions to 110 screens",
                         "subsections": [
                             {
                                 "title": "Stakeholder research",
-                                "body": "I ran working sessions with L & S electrical engineers to understand how they commission, tune, and troubleshoot excitation systems, and which readings they need side by side during each task. I also shadowed a technician through a commissioning workflow on the legacy tool."
+                                "body": "I held working sessions with L & S electrical engineers on how they commission, tune, and troubleshoot excitation systems, and which readings they need side by side. I shadowed 2 electrical engineers to see how they used the old legacy tool."
                             },
                             {
                                 "title": "Information architecture",
-                                "body": "I organized screens into task-based modes — configuration, monitoring, control, and fault analysis — so engineers could move between them without losing context. A/B testing with 4 to 5 engineers shaped the navigation."
+                                "body": "I organized 110 screens into task-based modes (configuration, monitoring, control, and fault analysis) so engineers could move between them without losing context. User research and A/B testing shaped the navigation."
                             },
                             {
                                 "title": "Interaction design for high-stakes control",
-                                "body": "I designed the auto-control and sequence screens with clear state indicators, confirmation steps for irreversible commands, and consistent placement of critical readings, following L & S's own accessibility and HMI standards."
+                                "body": "I designed the auto-control and sequence screens with clear state indicators, confirmation steps for irreversible commands, and consistent placement of critical readings."
                             },
                             {
                                 "title": "Data visualization",
-                                "body": "I designed the oscilloscope and COMTRADE views — channel toggles, zoom bands, and RMS, frequency, and phase measurement readouts — so engineers could isolate a fault window quickly."
+                                "body": "I designed the oscilloscope and COMTRADE views with channel toggles, zoom bands, and RMS, frequency, and phase measurement readouts, so engineers could isolate a fault window quickly."
                             },
                             {
                                 "title": "Design system",
-                                "body": "I created a reusable component library of gauges, metering tiles, and alarm states that let development scale consistently."
+                                "body": "I made a reusable component library of gauges, metering tiles, and alarm states, so development could scale to 110 pages consistently."
                             },
                             {
                                 "title": "Validation",
-                                "body": "I reviewed builds with engineers each iteration and refined layouts based on what they actually looked for first, conducting usability walkthroughs at roughly every two to four weeks. I also experimented with field testing during QA testing for AES-110s."
+                                "body": "I reviewed builds with the engineers each iteration and refined the layouts based on what they looked for first. I conducted usability walkthroughs every sprint or two. I saw the tool during quality assurance testing and high voltage product testing with the AES-110 exciters."
                             }
                         ]
                     },
                     {
                         "id": "final-product",
                         "label": "Final product",
-                        "title": "One tool for the whole job",
+                        "title": "One tool for configuring, monitoring, and analysis",
+                        "images": [
+                            {
+                                "src": "/images/ls-act/03-metering.png",
+                                "alt": "Metering screen for AES-110, with User: Admin under the logo. The left list includes Calibration, Controls, Limiters, Protection, Configure I/O, and COMTRADE. The page shows AC Measurement, Generator, and DC Measurement fields. Scope and English buttons sit at the bottom of the list."
+                            },
+                            {
+                                "src": "/images/ls-act/04-control-selected.png",
+                                "alt": "Control Selected screen. AC Display lists real power, reactive power, voltage, current, frequency, power angle, and bus voltage. Sequence, DC Display, and Display Units panels sit below. The tabs include Metering, Field Flash, Control Selected, System Operation, APS Calibration, Auto Sync, and Load Sharing."
+                            },
+                            {
+                                "src": "/images/ls-act/05-capability-curve.png",
+                                "alt": "Capability Curve screen with Dynamic Test selected. Panels show AC, DC, Status, Limiters, and a key for heating limits and loss of field. Auto, Manual, Raise, and Lower buttons are grouped. The graph area is blank."
+                            },
+                            {
+                                "src": "/images/ls-act/06-system-alarms.png",
+                                "alt": "System Alarms screen with HM Test selected. Two columns list alarms, including limiter, bridge, field breaker, and license alarms. Each row has a green OK label."
+                            },
+                            {
+                                "src": "/images/ls-act/07-step-dynamic.png",
+                                "alt": "Step Dynamic Testing screen with Dynamic Test selected. It shows Step Test Automatic with Set 1 and Set 2 gains, Step Test Manual, Open Loop Test with On and Off, a metering panel, and Auto, Manual, Raise, and Lower controls."
+                            },
+                            {
+                                "src": "/images/ls-act/08-controls.png",
+                                "alt": "Controls screen with HM Test selected. It shows AC and DC values, protection and limiter lists, Start, Stop, Reset, Raise, Lower, Auto, and Manual buttons, and an indicators list."
+                            },
+                            {
+                                "src": "/images/ls-act/09-automatic-control.png",
+                                "alt": "Automatic Control screen with Controls selected. A block diagram shows the 90D setpoint, under and over excitation limiters, proportional, integral, and derivative gains, and field current limits."
+                            },
+                            {
+                                "src": "/images/ls-act/10-pss-2b.png",
+                                "alt": "PSS 2B screen with Calibration selected. A block diagram shows dw and Pe inputs, time-constant blocks, KFF, and an output with Vs Max and Vs Min. The tabs read Automatic Control, Manual Control, PFR and RPR, and PSS2B."
+                            }
+                        ],
                         "paragraphs": [
-                            "One unified, scalable tool replaced several outdated tools for configuring, monitoring, and analyzing excitation systems. Engineers can analyze historical fault events in the same oscilloscope interface they use live."
+                            "The app is one tool for configuring, monitoring, and analyzing excitation systems.",
+                            "Engineers can analyze historical fault events in the same oscilloscope interface they use live. The patterns are consistent across 110 pages."
                         ]
                     },
                     {
                         "id": "impact",
                         "label": "Impact",
-                        "title": "Faster to configure, faster to diagnose",
+                        "title": "Easier to configure and use",
                         "paragraphs": [
-                            "Engineers can analyze historical fault events in the same oscilloscope interface they use live, shortening root-cause analysis from hours to minutes. Consistent patterns across all pages reduce training time for new technicians and lower the risk of operator error on live equipment. The product gives L & S a modern, branded software experience to pair with their hardware in customer sales."
+                            "Engineers and field technicians reported the previous software at 3/10 for ease of configuration and usability. They reported the new software at 8/10.",
+                            "They configure, monitor, and analyze the excitation system in one app. They can open a historical fault file in the same oscilloscope they use on a live unit."
                         ],
                         "stats": [
                             {
-                                "value": "50%",
-                                "label": "less configuration time through my workflow redesigns"
+                                "value": "3/10 to 8/10",
+                                "label": "ease of configuration and usability, from user report. The previous software was 3/10. The new software was 8/10."
                             }
                         ]
                     }
@@ -332,35 +425,35 @@
             "images": [
                 {
                     "src": "/images/snap/01-title.jpg",
-                    "alt": "Title slide on a yellow background. It reads UX Strategy Final Project and Snap Glasses Product Strategy. The header prints Alana Perry, Gabby Sladek, and Parker Cobb together, with UXD 4030. A photo shows black Spectacles and three people wearing them."
+                    "alt": "Yellow background. The text reads UX Strategy Final Project and Snap Glasses Product Strategy. The header lists Alana Perry and Parker Cobb with me, and UXD 4030. A photo shows black Spectacles and three people wearing them."
                 },
                 {
                     "src": "/images/snap/02-background.jpg",
-                    "alt": "Background on Specs. The bullets say the glasses are augmented reality, available through the developer program, paid for with a subscription, and aimed at broad, undefined use cases. The slide quotes BUILD THE FUTURE, TODAY and links to spectacles.com."
+                    "alt": "Background on Specs. The bullets list augmented reality, the developer program, a subscription, and broad, undefined use cases. The text quotes BUILD THE FUTURE, TODAY and links to spectacles.com."
                 },
                 {
                     "src": "/images/snap/03-strategic-question.jpg",
-                    "alt": "Strategic question slide. It asks what job, use case, or value proposition Snap should prioritize, and says a defined use case would help Snap target one market and make the product's value clearer."
+                    "alt": "Strategic question. It asks what job, use case, or value proposition Snap should prioritize. A defined use case would help Snap target one market and make the product's value clearer."
                 },
                 {
                     "src": "/images/snap/04-frameworks.jpg",
-                    "alt": "Frameworks slide. It lists jobs to be done, a business model canvas, lightweight competitor analysis, and scenario planning, each with a one-line purpose."
+                    "alt": "Frameworks. The list is jobs to be done, a business model canvas, lightweight competitor analysis, and scenario planning, each with a one-line purpose."
                 },
                 {
                     "src": "/images/snap/05-jobs-to-be-done.jpg",
-                    "alt": "Jobs to be done slide. The job is augmenting daily tasks by adding a digital element. It says users want more chances to use the product and fewer barriers, and that Snap has to name clear use cases and remove boundaries to use."
+                    "alt": "Jobs to be done. The job is augmenting daily tasks by adding a digital element. Users want more chances to use the product and fewer barriers. Snap has to name clear use cases and remove boundaries to use."
                 },
                 {
                     "src": "/images/snap/06-business-model-canvas.jpg",
-                    "alt": "Business model canvas slide. It says Specs is focused on partnerships that expand the software, and on Gen Z and Millennials."
+                    "alt": "Business model canvas. Specs is focused on partnerships that expand the software, and on Gen Z and Millennials."
                 },
                 {
                     "src": "/images/snap/07-competitor-analysis.jpg",
-                    "alt": "Competitor analysis slide. It compares XREAL 1 Pro, HoloLens, Meta glasses, and Rokid Max. The takeaways say Meta dominates the social media sphere, and that tech limitations are the main point of user frustration."
+                    "alt": "Competitor analysis. It compares XREAL 1 Pro, HoloLens, Meta glasses, and Rokid Max. Meta dominates the social media sphere, and tech limitations are the main point of user frustration."
                 },
                 {
                     "src": "/images/snap/08-scenario-planning.jpg",
-                    "alt": "Scenario planning matrix. The axes are user expectations and tech capabilities. The quadrants are Discouraged and Disheartened, The Norm, MVP Haven, and Unseen Potential. The takeaway says Specs lacks the capabilities for daily workforce use."
+                    "alt": "Scenario planning matrix. The axes are user expectations and tech capabilities. The quadrants are Discouraged and Disheartened, The Norm, MVP Haven, and Unseen Potential. The takeaway is that Specs lacks the capabilities for daily workforce use."
                 },
                 {
                     "src": "/images/snap/09-scenario-placement.jpg",
@@ -368,92 +461,104 @@
                 },
                 {
                     "src": "/images/snap/10-potential-markets.jpg",
-                    "alt": "Potential markets slide. Personal is marked oversaturated and Meta dominated. Corporate is marked unrealistic. Educational says AR hurts learning over the long term. Manufacturing is highlighted as the recommendation."
+                    "alt": "Potential markets. Personal is marked oversaturated and Meta dominated. Corporate is marked unrealistic. Education is set aside because AR hurts learning over the long term. Manufacturing is highlighted as the recommendation."
                 },
                 {
                     "src": "/images/snap/11-manufacturing-use-cases.jpg",
-                    "alt": "Manufacturing use cases slide. The bullets are overlaid assembly instructions, CAD designers sharing how pieces fit into a larger machine, and viewing 3D models at scale to take measurements by hand."
+                    "alt": "Manufacturing use cases. The bullets are overlaid assembly instructions, CAD designers sharing how pieces fit into a larger machine, and viewing 3D models at scale to take measurements by hand."
                 },
                 {
                     "src": "/images/snap/12-why-manufacturing.jpg",
-                    "alt": "Why manufacturing works. The slide lists an underserved market used by competitors, short use cases, alignment with partnerships Snap is forming, and no need for a mass purchase."
+                    "alt": "Why manufacturing works. The reasons are an underserved market used by competitors, short use cases, alignment with partnerships Snap is forming, and no need for a mass purchase."
                 },
                 {
                     "src": "/images/snap/13-counterarguments.jpg",
-                    "alt": "Counterarguments slide. Manufacturing does not align with Snap's other products, does not match the software being designed, and past manufacturing efforts by other companies have failed."
+                    "alt": "Counterarguments. Manufacturing does not align with Snap's other products, does not match the software being designed, and past manufacturing efforts by other companies have failed."
                 },
                 {
                     "src": "/images/snap/14-implications.jpg",
-                    "alt": "Implications slide. The bullets are audience shifts, meeting industry demands, new partnerships, steering the industry, and a larger monetary gain."
+                    "alt": "Implications. The bullets are audience shifts, meeting industry demands, new partnerships, steering the industry, and a larger monetary gain."
                 },
                 {
                     "src": "/images/snap/15-evaluation.jpg",
-                    "alt": "Evaluation slide. It lists total sales, purchase after trials, reviews, return rates, subscribers, and partnerships. It does not give numbers."
+                    "alt": "Evaluation. The measures are total sales, purchase after trials, reviews, return rates, subscribers, and partnerships. No numbers are given."
                 },
                 {
                     "src": "/images/snap/16-thank-you.jpg",
-                    "alt": "Closing slide on a yellow background. It reads Thank you and Questions. The header prints Alana Perry, Gabby Sladek, and Parker Cobb together, with UXD 4030."
+                    "alt": "Yellow background. The text reads Thank you and Questions. The header lists Alana Perry and Parker Cobb with me, and UXD 4030."
                 }
             ],
             "presentation": "",
             "awards": 0,
             "impact": {
                 "value": null,
-                "description": "The presentation recommends a market for Specs. It lists future measures and does not report a result."
+                "description": "We recommended manufacturing as the use case for Specs, with short tasks for assembly, CAD review, and measuring a model at full scale."
             },
             "case_study": {
-                "context": "Specs are augmented reality glasses. The background slide says they were available only through the developer program, that payment was a subscription, and that the use cases were broad and undefined. We asked what job, use case, or value proposition Snap should prioritize. The slide says a defined use case would help Snap target one market and make the product's value clearer.",
-                "my_role": "UX strategist, with Alana Perry and Parker Cobb. We worked together in person.",
+                "context": "Specs are Snap's augmented reality glasses. They were available only through the developer program, payment was a subscription, and the use cases were broad and undefined. Snap had no single job, use case, or value proposition to prioritize. A defined use case would help Snap target one market and make the product's value clearer to the person considering a pair.",
+                "my_role": "UX strategist.",
                 "action": [
                     {
                         "action_title": "Jobs to be done",
-                        "action_description": "I mapped the job as augmenting daily tasks by adding a digital element, and I wrote the outcome statements for that map. The deck marks four outcomes as high importance and low satisfaction. We concluded that Snap has to name clear use cases and remove boundaries to use."
+                        "action_description": "I mapped the job as augmenting daily tasks by adding a digital element, and I wrote the outcome statements for that map. We marked four outcomes as high importance and low satisfaction. From that map, Snap has to name clear use cases and remove boundaries to use."
                     },
                     {
                         "action_title": "Business model canvas",
-                        "action_description": "I made the business model canvas for Specs. The finding we kept is that Specs is focused on partnerships that expand the software, and on Gen Z and Millennials, the audience Snap is already popular with."
+                        "action_description": "I made the business model canvas for Specs. Specs depends on partnerships that expand the software, and on Gen Z and Millennials, the audience Snap already reaches."
                     },
                     {
                         "action_title": "Competitor analysis",
-                        "action_description": "I did some of the competitor analysis. We compared XREAL 1 Pro, Meta glasses, HoloLens, and Rokid Max. The final slide says Meta dominates the social media sphere, and that tech limitations are the main point of user frustration."
+                        "action_description": "I did some of the competitor analysis. We compared XREAL 1 Pro, Meta glasses, HoloLens, and Rokid Max. Meta dominates the social media sphere, and tech limitations are the main point of user frustration."
                     },
                     {
                         "action_title": "Scenario planning",
-                        "action_description": "I did the scenario planning. We plotted tech capabilities against user expectations and placed Specs in MVP Haven, the quadrant for low tech capabilities and low user expectations. The slide says Specs lacks the capabilities for daily workforce use."
+                        "action_description": "I did the scenario planning. We plotted tech capabilities against user expectations and placed Specs in MVP Haven, where both tech capabilities and user expectations are low. Specs lacks the capabilities for daily workforce use."
                     },
                     {
                         "action_title": "Strategic planning",
-                        "action_description": "I did the strategic planning with Alana Perry and Parker Cobb. We set personal use aside because that market is oversaturated and dominated by Meta. We set a general corporate rollout aside because a pair for every employee was unrealistic. We set education aside because the slide says AR hurts learning over the long term. We recommended manufacturing, with short tasks such as assembly instructions, CAD review, and full-scale measurement."
+                        "action_description": "I did the strategic planning. We set personal use aside because that market is oversaturated and dominated by Meta. We set a general corporate rollout aside because a pair for every employee was unrealistic. We set education aside because augmented reality hurts learning over the long term. We recommended manufacturing, with short tasks such as assembly instructions, CAD review, and full-scale measurement."
                     }
                 ],
-                "result": "We recommended manufacturing. The use cases are overlaid assembly instructions, CAD designers viewing how a piece fits into a larger machine, and measuring a 3D model at full scale by hand. The slides say the tasks are short, manufacturing has been used by competitors, and it fits partnerships Snap is forming. The counterarguments are that manufacturing does not align with Snap's other products, does not match the software being designed, and that other companies have failed at it. The evaluation slide names sales, trials, reviews, returns, subscribers, and partnerships. It gives no numbers.",
-                "summary": "Our team recommended that Snap prioritize manufacturing as the use case for Specs, the company's augmented reality glasses. The slides say Specs were available through the developer program and paid for with a subscription, and that the use cases were broad and undefined."
+                "result": "Our deliverable is the recommendation. Snap should prioritize manufacturing. A worker can see assembly instructions overlaid on the work, a CAD designer can see how a piece fits into a larger machine, and someone can view a 3D model at full scale and take measurements by hand. The tasks are short, competitors have used this market, and it fits partnerships Snap is forming. It does not require a pair for every employee. The counterarguments are that manufacturing does not align with Snap's other products, does not match the software being designed, and that other companies have failed at it. We named sales, purchases after trials, reviews, return rates, subscribers, and partnerships as later measures. We did not measure them.",
+                "summary": "I wrote a product strategy for Specs, Snap's augmented reality glasses. A person could get them through the developer program and pay with a subscription, and Snap had not named a primary use case. I recommended that Snap prioritize manufacturing. A worker would see assembly instructions overlaid on the work. A CAD designer would see how a piece fits a larger machine. Someone would measure a 3D model at full scale. Personal use was oversaturated and dominated by Meta. A company-wide rollout would have needed a pair for every employee. Education was set aside because augmented reality hurts learning over the long term."
             },
             "story": {
                 "eyebrow": "Product strategy",
                 "tldr": [
-                    "Our team recommended that Snap prioritize manufacturing as the use case for Specs, the company's augmented reality glasses. The slides say Specs were available through the developer program and paid for with a subscription, and that the use cases were broad and undefined.",
-                    "The presentation recommends a market for Specs. It lists future measures and does not report a result."
+                    "I wrote a product strategy for Specs, Snap's augmented reality glasses. A person could get them through the developer program and pay with a subscription, and Snap had not named a primary use case.",
+                    "I recommended that Snap prioritize manufacturing. A worker would see assembly instructions overlaid on the work. A CAD designer would see how a piece fits a larger machine. Someone would measure a 3D model at full scale. Personal use was oversaturated and dominated by Meta. A company-wide rollout would have needed a pair for every employee. Education was set aside because augmented reality hurts learning over the long term."
                 ],
                 "facts": [
                     {
                         "label": "My role",
-                        "value": "UX strategist, with Alana Perry and Parker Cobb. We worked together in person."
+                        "value": "UX strategist."
+                    },
+                    {
+                        "label": "Teammates",
+                        "value": "Alana Perry and Parker Cobb. We worked together in person."
+                    },
+                    {
+                        "label": "Deliverable",
+                        "value": "A product strategy recommendation for Specs."
+                    },
+                    {
+                        "label": "Recommendation",
+                        "value": "Manufacturing."
                     }
                 ],
                 "sections": [
                     {
                         "id": "background",
                         "label": "Background",
-                        "title": "Specs in the developer program",
+                        "title": "Specs, with no primary use case",
                         "images": [
                             {
                                 "src": "/images/snap/02-background.jpg",
-                                "alt": "Background on Specs. The bullets say the glasses are augmented reality, available through the developer program, paid for with a subscription, and aimed at broad, undefined use cases. The slide quotes BUILD THE FUTURE, TODAY and links to spectacles.com."
+                                "alt": "Background on Specs. The bullets list augmented reality, the developer program, a subscription, and broad, undefined use cases. The text quotes BUILD THE FUTURE, TODAY and links to spectacles.com."
                             }
                         ],
                         "paragraphs": [
-                            "Specs are augmented reality glasses. The background slide says they were available only through the developer program, that payment was a subscription, and that the use cases were broad and undefined."
+                            "Specs are Snap's augmented reality glasses. A person could get them through the developer program and pay with a subscription. Snap had described the product with the line \"BUILD THE FUTURE, TODAY,\" and had not named a primary use case."
                         ]
                     },
                     {
@@ -463,11 +568,11 @@
                         "images": [
                             {
                                 "src": "/images/snap/03-strategic-question.jpg",
-                                "alt": "Strategic question slide. It asks what job, use case, or value proposition Snap should prioritize, and says a defined use case would help Snap target one market and make the product's value clearer."
+                                "alt": "Strategic question. It asks what job, use case, or value proposition Snap should prioritize. A defined use case would help Snap target one market and make the product's value clearer."
                             }
                         ],
                         "paragraphs": [
-                            "We asked what job, use case, or value proposition Snap should prioritize. The slide says a defined use case would help Snap target one market and make the product's value clearer."
+                            "Snap needed one job, use case, or value proposition to prioritize. Without that, Snap could not aim the product at one market, and a person considering a pair could not tell what the glasses were for."
                         ]
                     },
                     {
@@ -477,23 +582,23 @@
                         "images": [
                             {
                                 "src": "/images/snap/04-frameworks.jpg",
-                                "alt": "Frameworks slide. It lists jobs to be done, a business model canvas, lightweight competitor analysis, and scenario planning, each with a one-line purpose."
+                                "alt": "Frameworks. The list is jobs to be done, a business model canvas, lightweight competitor analysis, and scenario planning, each with a one-line purpose."
                             },
                             {
                                 "src": "/images/snap/05-jobs-to-be-done.jpg",
-                                "alt": "Jobs to be done slide. The job is augmenting daily tasks by adding a digital element. It says users want more chances to use the product and fewer barriers, and that Snap has to name clear use cases and remove boundaries to use."
+                                "alt": "Jobs to be done. The job is augmenting daily tasks by adding a digital element. Users want more chances to use the product and fewer barriers. Snap has to name clear use cases and remove boundaries to use."
                             },
                             {
                                 "src": "/images/snap/06-business-model-canvas.jpg",
-                                "alt": "Business model canvas slide. It says Specs is focused on partnerships that expand the software, and on Gen Z and Millennials."
+                                "alt": "Business model canvas. Specs is focused on partnerships that expand the software, and on Gen Z and Millennials."
                             },
                             {
                                 "src": "/images/snap/07-competitor-analysis.jpg",
-                                "alt": "Competitor analysis slide. It compares XREAL 1 Pro, HoloLens, Meta glasses, and Rokid Max. The takeaways say Meta dominates the social media sphere, and that tech limitations are the main point of user frustration."
+                                "alt": "Competitor analysis. It compares XREAL 1 Pro, HoloLens, Meta glasses, and Rokid Max. Meta dominates the social media sphere, and tech limitations are the main point of user frustration."
                             },
                             {
                                 "src": "/images/snap/08-scenario-planning.jpg",
-                                "alt": "Scenario planning matrix. The axes are user expectations and tech capabilities. The quadrants are Discouraged and Disheartened, The Norm, MVP Haven, and Unseen Potential. The takeaway says Specs lacks the capabilities for daily workforce use."
+                                "alt": "Scenario planning matrix. The axes are user expectations and tech capabilities. The quadrants are Discouraged and Disheartened, The Norm, MVP Haven, and Unseen Potential. The takeaway is that Specs lacks the capabilities for daily workforce use."
                             },
                             {
                                 "src": "/images/snap/09-scenario-placement.jpg",
@@ -503,23 +608,23 @@
                         "subsections": [
                             {
                                 "title": "Jobs to be done",
-                                "body": "I mapped the job as augmenting daily tasks by adding a digital element, and I wrote the outcome statements for that map. The deck marks four outcomes as high importance and low satisfaction. We concluded that Snap has to name clear use cases and remove boundaries to use."
+                                "body": "I mapped the job as augmenting daily tasks by adding a digital element, and I wrote the outcome statements for that map. We marked four outcomes as high importance and low satisfaction. From that map, Snap has to name clear use cases and remove boundaries to use."
                             },
                             {
                                 "title": "Business model canvas",
-                                "body": "I made the business model canvas for Specs. The finding we kept is that Specs is focused on partnerships that expand the software, and on Gen Z and Millennials, the audience Snap is already popular with."
+                                "body": "I made the business model canvas for Specs. Specs depends on partnerships that expand the software, and on Gen Z and Millennials, the audience Snap already reaches."
                             },
                             {
                                 "title": "Competitor analysis",
-                                "body": "I did some of the competitor analysis. We compared XREAL 1 Pro, Meta glasses, HoloLens, and Rokid Max. The final slide says Meta dominates the social media sphere, and that tech limitations are the main point of user frustration."
+                                "body": "I did some of the competitor analysis. We compared XREAL 1 Pro, Meta glasses, HoloLens, and Rokid Max. Meta dominates the social media sphere, and tech limitations are the main point of user frustration. HoloLens had been used for modeling and design, then stalled when the software and hardware were not updated. XREAL 1 Pro is aimed at gaming and media and is limited by a tether. Rokid Max competes with Meta on translation, music, and photo capture."
                             },
                             {
                                 "title": "Scenario planning",
-                                "body": "I did the scenario planning. We plotted tech capabilities against user expectations and placed Specs in MVP Haven, the quadrant for low tech capabilities and low user expectations. The slide says Specs lacks the capabilities for daily workforce use."
+                                "body": "I did the scenario planning. We plotted tech capabilities against user expectations. We placed Specs in MVP Haven, where both are low. Specs lacks the capabilities for daily workforce use. HoloLens and XREAL 1 Pro sat where expectations are high and capabilities are low. Meta glasses and Rokid Max sat where both are high."
                             },
                             {
                                 "title": "Strategic planning",
-                                "body": "I did the strategic planning with Alana Perry and Parker Cobb. We set personal use aside because that market is oversaturated and dominated by Meta. We set a general corporate rollout aside because a pair for every employee was unrealistic. We set education aside because the slide says AR hurts learning over the long term. We recommended manufacturing, with short tasks such as assembly instructions, CAD review, and full-scale measurement."
+                                "body": "I did the strategic planning. We set personal use aside because that market is oversaturated and dominated by Meta. We set a general corporate rollout aside because a pair for every employee was unrealistic. We set education aside because augmented reality hurts learning over the long term. We recommended manufacturing."
                             }
                         ]
                     },
@@ -530,47 +635,47 @@
                         "images": [
                             {
                                 "src": "/images/snap/10-potential-markets.jpg",
-                                "alt": "Potential markets slide. Personal is marked oversaturated and Meta dominated. Corporate is marked unrealistic. Educational says AR hurts learning over the long term. Manufacturing is highlighted as the recommendation."
+                                "alt": "Potential markets. Personal is marked oversaturated and Meta dominated. Corporate is marked unrealistic. Education is set aside because AR hurts learning over the long term. Manufacturing is highlighted as the recommendation."
                             },
                             {
                                 "src": "/images/snap/11-manufacturing-use-cases.jpg",
-                                "alt": "Manufacturing use cases slide. The bullets are overlaid assembly instructions, CAD designers sharing how pieces fit into a larger machine, and viewing 3D models at scale to take measurements by hand."
+                                "alt": "Manufacturing use cases. The bullets are overlaid assembly instructions, CAD designers sharing how pieces fit into a larger machine, and viewing 3D models at scale to take measurements by hand."
                             },
                             {
                                 "src": "/images/snap/12-why-manufacturing.jpg",
-                                "alt": "Why manufacturing works. The slide lists an underserved market used by competitors, short use cases, alignment with partnerships Snap is forming, and no need for a mass purchase."
+                                "alt": "Why manufacturing works. The reasons are an underserved market used by competitors, short use cases, alignment with partnerships Snap is forming, and no need for a mass purchase."
                             },
                             {
                                 "src": "/images/snap/13-counterarguments.jpg",
-                                "alt": "Counterarguments slide. Manufacturing does not align with Snap's other products, does not match the software being designed, and past manufacturing efforts by other companies have failed."
+                                "alt": "Counterarguments. Manufacturing does not align with Snap's other products, does not match the software being designed, and past manufacturing efforts by other companies have failed."
                             },
                             {
                                 "src": "/images/snap/14-implications.jpg",
-                                "alt": "Implications slide. The bullets are audience shifts, meeting industry demands, new partnerships, steering the industry, and a larger monetary gain."
+                                "alt": "Implications. The bullets are audience shifts, meeting industry demands, new partnerships, steering the industry, and a larger monetary gain."
                             }
                         ],
                         "paragraphs": [
-                            "We recommended manufacturing. The use cases are overlaid assembly instructions, CAD designers viewing how a piece fits into a larger machine, and measuring a 3D model at full scale by hand.",
-                            "The slides say the tasks are short, manufacturing has been used by competitors, and it fits partnerships Snap is forming. The counterarguments are that manufacturing does not align with Snap's other products, does not match the software being designed, and that other companies have failed at it."
+                            "We recommended manufacturing. A worker can see assembly instructions overlaid on the work. A CAD designer can see how a piece fits into a larger machine. Someone can view a 3D model at full scale and take measurements by hand.",
+                            "The tasks are short. Competitors have already used manufacturing. The work fits partnerships Snap is forming, and it does not require a pair for every employee. The counterarguments are that manufacturing does not align with Snap's other products, that it does not match the software being designed, and that other companies have failed at it."
                         ]
                     },
                     {
                         "id": "impact",
                         "label": "Outcome",
-                        "title": "No measured result",
+                        "title": "One market, and a short task",
                         "images": [
                             {
                                 "src": "/images/snap/15-evaluation.jpg",
-                                "alt": "Evaluation slide. It lists total sales, purchase after trials, reviews, return rates, subscribers, and partnerships. It does not give numbers."
+                                "alt": "Evaluation. The measures are total sales, purchase after trials, reviews, return rates, subscribers, and partnerships. No numbers are given."
                             },
                             {
                                 "src": "/images/snap/16-thank-you.jpg",
-                                "alt": "Closing slide on a yellow background. It reads Thank you and Questions. The header prints Alana Perry, Gabby Sladek, and Parker Cobb together, with UXD 4030."
+                                "alt": "Yellow background. The text reads Thank you and Questions. The header lists Alana Perry and Parker Cobb with me, and UXD 4030."
                             }
                         ],
                         "paragraphs": [
-                            "The evaluation slide names sales, trials, reviews, returns, subscribers, and partnerships. It gives no numbers.",
-                            "The presentation recommends a market for Specs. It lists future measures and does not report a result."
+                            "The recommendation gives Snap one market to build toward. It gives a manufacturing customer a short task the glasses can finish, instead of a broad and undefined use case.",
+                            "We named the measures Snap could use later. They are total sales, purchase after a trial, reviews, return rates, subscribers, and partnerships. We did not measure them. The audience would shift, the product would have to meet manufacturing demands, and Snap would need new partnerships."
                         ]
                     }
                 ]
@@ -584,31 +689,225 @@
             ],
             "images": [
                 {
-                    "src": "/images/poppy-1.png",
-                    "alt": "Poppy Bakery"
-                },
-                {
-                    "src": "/images/poppy-2.png",
-                    "alt": "Poppy Bakery"
+                    "src": "/images/poppy/01-homepage.png",
+                    "alt": "Poppy Bakery homepage. A bun sits on a plate at left. At right, the address is 2021 E. Ivanhoe Place, Milwaukee, WI, with the phone number (414) 249-3844, the note currently not accepting phone orders, and a Learn More button. Empty cream space sits between the photos."
                 }
             ],
             "presentation": "",
             "awards": 0,
             "impact": {
-                "value": "0",
-                "description": "Results coming soon"
+                "value": null,
+                "description": "Until Poppy makes the recommended edits, a person looking for the bakery on a phone still waits on a slow page and can miss the menu."
             },
             "case_study": {
-                "context": "Lorem ipsum",
-                "my_role": "Lorem ipsum",
+                "context": "Poppy Bakery is a small-batch bakery on Milwaukee's East Side. Chef and owner Amy opened the shop in 2025 after a 2023 pop-up at farmers' markets. People use poppybakery.com to find the address, hours, menu, and catering. We audited the site and did not change the live site.",
+                "my_role": "SEO auditor.",
                 "action": [
                     {
-                        "action_title": "Project work",
-                        "action_description": "Lorem ipsum"
+                        "action_title": "Keywords",
+                        "action_description": "We used Mangools with search data from Milwaukee residents. The terms people type include bakery near me, Milwaukee bakery, catering near me, gluten free bakery near me, local bakery near me, and organic bakery. The homepage has little text, so few of those terms are on the page."
+                    },
+                    {
+                        "action_title": "Content, metadata, and URLs",
+                        "action_description": "The homepage has product photos and empty cream space where copy and a menu button could sit. Five of seven pages had no meta description. The homepage description misspells ingredients as incredients. The only H1 is on the homepage, and it reads \"sweet. savory. local.\" Contact, hours, preorder, about, and menu had no H1. The hours page URL is /home-2. The sitemap also lists /home and /home-1."
+                    },
+                    {
+                        "action_title": "Speed, crawl, and off-page",
+                        "action_description": "On a phone, Lighthouse scored performance at 51, with largest contentful paint at 15.5 seconds. PageSpeed Insights scored 48, with largest contentful paint at 18.5 seconds, and the Core Web Vitals assessment failed. On desktop, Lighthouse scored 79 and PageSpeed Insights scored 34. The sitemap was valid. Ahrefs found 0 broken links on the site and 0 pointing at it. Semrush counted 119 referring domains and 186 backlinks. Blooming Lotus had 1,019 backlinks. Peter Sciortino had 1,144. Instagram had 6,430 followers. Facebook and Yelp were not linked from the site."
+                    },
+                    {
+                        "action_title": "Recommendations",
+                        "action_description": "We wrote a Squarespace edit order for Poppy. Week 1 is meta descriptions, the incredients typo, one H1 per page, the /home-2 URL, and links to Instagram, Facebook, and Yelp. Weeks 2 through 4 add local keywords to the copy, a homepage link to the menu, and a clearer catering button. Month 2 compresses images. Months 2 and 3 add local backlinks and more Facebook posts. We did not change the live site."
                     }
                 ],
-                "result": "Lorem ipsum",
-                "summary": "Lorem ipsum"
+                "result": "A person looking for a Milwaukee bakery, the menu, or catering can still miss Poppy. Five pages have no meta description. The homepage heading does not name the bakery. The local search terms are not in the copy. The homepage has no link to the menu. On a phone, the largest content took 15.5 to 18.5 seconds. Competitors have more than 1,000 backlinks; Poppy has 186. We gave Poppy the order of Squarespace edits. We did not change the live site.",
+                "summary": "Poppy Bakery is a small-batch bakery on Milwaukee's East Side. People use poppybakery.com to find the address, hours, menu, and catering. I audited the site so those people can find Poppy and use it. Most pages had no meta description. The homepage heading does not name the bakery. On a phone, the largest content had an unreasonably long load time. That load time can be improved by compressing and resizing images before upload, adding width and height, and reviewing font-display and cache settings. Search can be improved with meta descriptions, headings that name each page, a homepage link to the menu, local keywords in the copy, and local backlinks."
+            },
+            "story": {
+                "eyebrow": "Technical SEO",
+                "tldr": [
+                    "Poppy Bakery is a small-batch bakery on Milwaukee's East Side. People use poppybakery.com to find the address, hours, menu, and catering. I audited the site so those people can find Poppy and use it.",
+                    "Most pages had no meta description. The homepage heading does not name the bakery. On a phone, the largest content had an unreasonably long load time. That load time can be improved by compressing and resizing images before upload, adding width and height, and reviewing font-display and cache settings. Search can be improved with meta descriptions, headings that name each page, a homepage link to the menu, local keywords in the copy, and local backlinks."
+                ],
+                "facts": [
+                    {
+                        "label": "My role",
+                        "value": "SEO auditor."
+                    },
+                    {
+                        "label": "Teammates",
+                        "value": "Cole Sandee, Parker Cobb, and Alton Wimmer."
+                    },
+                    {
+                        "label": "Site",
+                        "value": "poppybakery.com, on Squarespace"
+                    },
+                    {
+                        "label": "Tools",
+                        "value": "Mangools, Screaming Frog, Lighthouse, PageSpeed Insights, Ahrefs, Semrush, and XML-Sitemaps"
+                    }
+                ],
+                "sections": [
+                    {
+                        "id": "background",
+                        "label": "Background",
+                        "title": "A small-batch bakery on the East Side",
+                        "quote": "Poppy Bakery is a small batch Wisconsin bakery focusing on quality and seasonality. We strive to highlight nostalgic flavors utilizing local incredients.",
+                        "images": [
+                            {
+                                "src": "/images/poppy/02-blooming-lotus-scores.png",
+                                "alt": "Lighthouse scores for bloominglotusbakery at blbmke.com. Performance 72, accessibility 94, best practices 100, SEO 92."
+                            },
+                            {
+                                "src": "/images/poppy/03-sciortino-scores.png",
+                                "alt": "Lighthouse scores for petersciortinosbakery.com. Performance 61, accessibility 75, best practices 100, SEO 85."
+                            }
+                        ],
+                        "paragraphs": [
+                            "Poppy Bakery is a small-batch bakery at 2021 E. Ivanhoe Place on Milwaukee's East Side. Chef and owner Amy opened the shop in 2025 after a 2023 pop-up at farmers' markets. The bakery uses local produce, flour, and dairy, sells seasonal pastries in small batches, and closes when the day's goods sell out.",
+                            "People use the site to find the address, hours, menu, and catering. The homepage meta description is the sentence quoted above. Ingredients is misspelled.",
+                            "We compared Blooming Lotus Bakery, a gluten-free shop down the street, and Peter Sciortino Bakery, which ships and sells in grocery stores. Blooming Lotus scored 72 for performance. Peter Sciortino scored 61. Both had more than 1,000 backlinks. Poppy had 186."
+                        ]
+                    },
+                    {
+                        "id": "problem",
+                        "label": "Problem",
+                        "title": "People have to find the shop, then reach the menu",
+                        "images": [
+                            {
+                                "src": "/images/poppy/04-pagespeed-desktop.png",
+                                "alt": "PageSpeed Insights desktop lab scores for poppybakery.com. Performance 34, accessibility 92, best practices 96, SEO 92. First contentful paint 0.8 seconds. Largest contentful paint 2.5 seconds. Total blocking time 900 milliseconds. Cumulative layout shift 0.553. Speed index 1.7 seconds. A thumbnail of the homepage sits on the right."
+                            },
+                            {
+                                "src": "/images/poppy/05-lighthouse-desktop.png",
+                                "alt": "Lighthouse desktop scores for poppybakery.com. Performance 79, accessibility 92, best practices 73, SEO 92."
+                            },
+                            {
+                                "src": "/images/poppy/06-lighthouse-mobile.png",
+                                "alt": "Lighthouse mobile scores for poppybakery.com. Performance 51, accessibility 92, best practices 73, SEO 92."
+                            },
+                            {
+                                "src": "/images/poppy/07-pagespeed-mobile.png",
+                                "alt": "PageSpeed Insights mobile lab scores for poppybakery.com. Performance 48, accessibility 92, best practices 96, SEO 92. First contentful paint 4.4 seconds. Largest contentful paint 18.5 seconds. Total blocking time 440 milliseconds. Cumulative layout shift 0. Speed index 7.9 seconds. A thumbnail of the mobile homepage sits on the right."
+                            }
+                        ],
+                        "paragraphs": [
+                            "A person searching bakery near me or Milwaukee bakery has to find the site, understand what Poppy sells, and reach the menu or catering. Missing descriptions, a heading that does not name the bakery, empty space where copy and a menu button could sit, and a slow phone load can stop that.",
+                            "On a phone, Lighthouse scored performance at 51, with largest contentful paint at 15.5 seconds. PageSpeed Insights scored 48, with largest contentful paint at 18.5 seconds, and the Core Web Vitals assessment failed. On desktop the two tools disagreed. Lighthouse scored performance at 79. PageSpeed Insights scored 34, with largest contentful paint at 2.5 seconds, total blocking time at 900 milliseconds, and cumulative layout shift at 0.553."
+                        ]
+                    },
+                    {
+                        "id": "process",
+                        "label": "Process",
+                        "title": "What we checked",
+                        "images": [
+                            {
+                                "src": "/images/poppy/08-keyword-bakery-near-me.png",
+                                "alt": "Mangools row for bakery near me. Average monthly queries 5.9K. Keyword difficulty 30. Trend down 11%."
+                            },
+                            {
+                                "src": "/images/poppy/09-keyword-milwaukee-bakery.png",
+                                "alt": "Mangools row for milwaukee bakery. Average monthly queries 920. Keyword difficulty 42. Trend down 20%."
+                            },
+                            {
+                                "src": "/images/poppy/10-keyword-catering-near-me.png",
+                                "alt": "Mangools row for catering near me. Average monthly queries 270. Keyword difficulty 30. Trend down 22%."
+                            },
+                            {
+                                "src": "/images/poppy/11-keyword-gluten-free.png",
+                                "alt": "Mangools row for gluten free bakery near me. Average monthly queries 180. Keyword difficulty 20. Trend 0%."
+                            },
+                            {
+                                "src": "/images/poppy/12-keyword-local-bakery.png",
+                                "alt": "Mangools row for local bakery near me. Average monthly queries 50. Keyword difficulty 32. Trend up 17%."
+                            },
+                            {
+                                "src": "/images/poppy/13-keyword-organic-bakery.png",
+                                "alt": "Mangools row for organic bakery. Average monthly queries 10. Keyword difficulty 21. Trend up 100%."
+                            }
+                        ],
+                        "subsections": [
+                            {
+                                "title": "Keywords",
+                                "body": "We used Mangools with search data from Milwaukee residents. The terms people type include bakery near me, Milwaukee bakery, catering near me, gluten free bakery near me, local bakery near me, and organic bakery. The homepage has little text, so few of those terms are on the page. Poppy is not a gluten-free bakery, and it does sell a few gluten-free items that the site does not highlight. We recommended writing those terms into the homepage, menu captions, catering copy, and about page."
+                            },
+                            {
+                                "title": "Content, metadata, and URLs",
+                                "body": "The homepage uses product photos and galleries. It has little text, which leaves empty cream space and few keywords. The only call to action on the homepage is Learn More, which goes to About. There is no homepage link to the menu. The catering page has a button with no explanation of where it goes, and the request form sits off the Poppy site. Five of seven pages had no meta description. Page titles were unique and none were missing. The homepage description misspells ingredients as incredients. The only H1 is on the homepage, and it reads \"sweet. savory. local.\" That heading is shorter than Semrush's 20 to 70 character range, and it does not say the page is a Milwaukee bakery. Contact, /home-2, preorder, about, and menu had no H1. The hours page URL is /home-2."
+                            },
+                            {
+                                "title": "Speed on desktop and mobile",
+                                "body": "We ran Lighthouse and PageSpeed Insights on desktop and on a phone. Accessibility scored 92 in both tools. JPEG files on Squarespace's CDN were larger than the size they display. PageSpeed Insights estimated about 349 KiB of savings from better image delivery. We recommended compressing and resizing images before upload, adding width and height, and reviewing font-display and cache settings that Squarespace may limit."
+                            },
+                            {
+                                "title": "Crawl, index, and links",
+                                "body": "The site is Squarespace. robots.txt blocks AI training crawlers, allows search engine crawlers, and points to the sitemap. XML-Sitemaps reported the sitemap valid, with no errors. Screaming Frog found no orphan URLs. The sitemap lists /home, /home-1, and /home-2 as well as the real pages, and it marks daily updates on pages that do not change every day. Ahrefs found 0 broken links on the site and 0 pointing at it."
+                            },
+                            {
+                                "title": "Social profiles and backlinks",
+                                "body": "Instagram had 137 posts and 6,430 followers, and it is the social profile linked from the site. Facebook had 783 followers. Yelp listed 4.7 stars, 23 reviews, and 103 photos. We had to search to find Facebook and Yelp. Semrush counted 119 referring domains, up 8%, and 186 backlinks, up 16%. Organic traffic was about 1.7K. Blooming Lotus had 1,019 backlinks and 4.6K Facebook followers. Peter Sciortino had 1,144 backlinks and 8.1K Facebook followers. We recommended links from Milwaukee food blogs, neighborhood publications, tourism pages, and event listings, plus Facebook and Yelp links on the site."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "final-product",
+                        "label": "Final product",
+                        "title": "What to keep and what to fix in Squarespace",
+                        "images": [
+                            {
+                                "src": "/images/poppy/14-missing-meta-descriptions.png",
+                                "alt": "Screaming Frog meta description counts. All 7 pages. Missing 5, which is 71.43%."
+                            },
+                            {
+                                "src": "/images/poppy/15-missing-h1.png",
+                                "alt": "Screaming Frog H1 counts. The homepage at poppybakery.com has one H1, \"sweet. savory. local.\" Contact, cart, home-2, preorder, about, and menu have 0."
+                            },
+                            {
+                                "src": "/images/poppy/16-image-delivery.png",
+                                "alt": "PageSpeed Insights image delivery warning. Estimated savings of 349 KiB. A Squarespace CDN JPEG is 99.9 KiB and displays at 186 by 249 pixels while the file is 500 by 667."
+                            },
+                            {
+                                "src": "/images/poppy/17-sitemap-valid.png",
+                                "alt": "XML-Sitemaps validation for https://www.poppybakery.com/sitemap.xml. Sitemap is valid. No issues detected. No warnings. No errors. Character set UTF-8."
+                            },
+                            {
+                                "src": "/images/poppy/18-no-broken-links.png",
+                                "alt": "Ahrefs report for poppybakery.com. Broken links on the site 0. Broken links to the site 0."
+                            },
+                            {
+                                "src": "/images/poppy/19-backlinks.png",
+                                "alt": "Semrush overview for poppybakery.com. Referring domains 119, up 8%. Backlinks 186, up 16%. Monthly visits n/a. Organic traffic 1.7K. Outbound domains 4."
+                            }
+                        ],
+                        "paragraphs": [
+                            "Keep the product photos, the valid sitemap, and the clean inbound and outbound links. Fix the missing meta descriptions, the incredients typo, one H1 on each page that names the page, the /home-2 URL, unused duplicate home URLs, image file size, a homepage link to the menu, a catering button that says where it goes, and links to Facebook and Yelp.",
+                            "Week 1 is metadata, the typo, H1 tags, the hours URL, and social links. Weeks 2 and 3 add short copy that uses bakery near me, Milwaukee bakery, local bakery near me, catering near me, gluten free bakery near me, and organic bakery. Weeks 3 and 4 add the menu button and a clearer catering path. Month 2 compresses images. Months 2 and 3 add local backlinks and more Facebook posts. We listed Google Search Console, Google Analytics 4, Google Business Profile, PageSpeed Insights, Screaming Frog, and Semrush, Ahrefs, or Mangools for later checks. We did not change the live site."
+                        ]
+                    },
+                    {
+                        "id": "impact",
+                        "label": "Impact",
+                        "title": "What a visitor still runs into",
+                        "paragraphs": [
+                            "We did not change the live site. Until Poppy makes the edits, a person can still land from search on a page with no meta description, read a homepage heading that does not name the bakery, fail to find the menu from the homepage, or wait 15.5 to 18.5 seconds on a phone for the largest content to paint.",
+                            "The order of work is the five missing meta descriptions, the homepage typo, one H1 per page, the /home-2 URL, the local keywords in the copy, a homepage link to the menu, smaller images, and local backlinks so Poppy can appear in search next to bakeries that already have more than 1,000 backlinks."
+                        ],
+                        "stats": [
+                            {
+                                "value": "18.5s",
+                                "label": "mobile largest contentful paint in PageSpeed Insights. Lighthouse measured 15.5 seconds on a phone."
+                            },
+                            {
+                                "value": "5",
+                                "label": "of 7 pages were missing a meta description."
+                            },
+                            {
+                                "value": "186",
+                                "label": "backlinks. Blooming Lotus had 1,019. Peter Sciortino had 1,144."
+                            }
+                        ]
+                    }
+                ]
             }
         },
         {
@@ -620,11 +919,11 @@
             "images": [
                 {
                     "src": "/images/danceworks-1.jpg",
-                    "alt": "Presentation slide titled Needs Improvement. Desktop PageSpeed scored 58, with largest contentful paint at 2.7 seconds. Mobile scored 44, with largest contentful paint at 3 seconds. Both failed the Core Web Vitals assessment."
+                    "alt": "Needs Improvement. Desktop PageSpeed scored 58, with largest contentful paint at 2.7 seconds. Mobile scored 44, with largest contentful paint at 3 seconds. Both failed the Core Web Vitals assessment."
                 },
                 {
                     "src": "/images/danceworks-2.jpg",
-                    "alt": "Closing slide. Strengths listed are sitemaps, SSL certification, and accessibility. Items that need improvement are 4XX errors, Core Web Vitals performance, code efficiency, keywords, and broken links."
+                    "alt": "Strengths listed are sitemaps, SSL certification, and accessibility. Items that need improvement are 4XX errors, Core Web Vitals performance, code efficiency, keywords, and broken links."
                 }
             ],
             "presentation": "/pdfs/danceworks-mke.pdf",
@@ -634,8 +933,8 @@
                 "description": "broken links from other sites, with 301 redirects recommended"
             },
             "case_study": {
-                "context": "Danceworks, Inc. is a 501(c)(3) nonprofit founded in 1992. Its mission is to enhance joy, health, and creativity by engaging the community through dance. People use danceworksmke.org to find classes, performances, and ways to support the organization. In February 2026, for UXD3050, I audited the site's technical SEO and prepared a presentation of the findings for Danceworks.",
-                "my_role": "Technical SEO auditor and presenter.",
+                "context": "Danceworks, Inc. is a 501(c)(3) nonprofit founded in 1992. Its mission is to enhance joy, health, and creativity by engaging the community through dance. People use danceworksmke.org to find classes, performances, and ways to support the organization. In February 2026 I audited the site's technical SEO. I did not change the live site.",
+                "my_role": "Technical SEO auditor.",
                 "action": [
                     {
                         "action_title": "Crawl and index review",
@@ -650,23 +949,23 @@
                         "action_description": "PageSpeed Insights scored performance at 58 on desktop and 44 on mobile. Both failed the Core Web Vitals assessment. Desktop largest contentful paint was 2.7 seconds. Mobile largest contentful paint was 3 seconds, and mobile time to first byte was also flagged. Cumulative layout shift was 0. Mobile accessibility scored between 91 and 100 in PageSpeed Insights and Lighthouse. With a warm cache, DOMContentLoaded was 245ms. With the cache disabled, it was 735ms. Lighthouse estimated about 300ms of savings from deferring render-blocking files, including the Vimeo player and first-party CSS and jQuery. SEOptimer showed SSL enabled, HTTP redirected to HTTPS, and an A+ for on-page SEO."
                     },
                     {
-                        "action_title": "Recommendations and the presentation",
-                        "action_description": "I wrote the audit and built a 12-slide presentation for Danceworks. The recommendations were 301 redirects for the 77 inbound broken links, the 24 keywords added to the page content, repairs for the 404s and other 4XX responses, deferred or removed render-blocking scripts, richer schema, underlines on links that were identified by color alone, and removal of unused CSS and JavaScript. I did not change the live site."
+                        "action_title": "Recommendations",
+                        "action_description": "I wrote the audit for Danceworks. The recommendations were 301 redirects for the 77 inbound broken links, the 24 keywords added to the page content, repairs for the 404s and other 4XX responses, deferred or removed render-blocking scripts, richer schema, underlines on links that were identified by color alone, and removal of unused CSS and JavaScript. I did not change the live site."
                     }
                 ],
-                "result": "Danceworks received a record of what to keep and what to fix. Keep the sitemaps, the SSL setup, and the mobile accessibility. Fix the 77 inbound broken links, put the 24 keywords on the pages, repair the 6 internal 404s, and reduce render-blocking files so Core Web Vitals can pass.",
-                "summary": "Audited danceworksmke.org for Danceworks, Inc. The site had valid sitemaps, SSL, and strong mobile accessibility. I recommended 301 redirects for 77 broken inbound links, on-page use of 24 missing keywords, and fixes for failing Core Web Vitals."
+                "result": "A person looking for a class, a performance, or a way to support Danceworks can still miss the page. Seventy-seven links from other sites are broken, 24 configured keywords never appear on the pages, and Core Web Vitals failed on desktop and mobile. I gave Danceworks the order of fixes. Keep the sitemaps, the SSL setup, and the mobile accessibility. Add 301 redirects for the 77 inbound broken links, put the 24 keywords on the pages, repair the 6 internal 404s, and reduce render-blocking files so Core Web Vitals can pass. I did not change the live site.",
+                "summary": "Danceworks is a Milwaukee nonprofit. People use danceworksmke.org to find classes, performances, and ways to support the organization. I audited the site's technical SEO. Inbound links from other sites were broken. Configured keywords never appeared on the pages. Desktop and mobile both failed Core Web Vitals. Those problems can be improved with 301 redirects, putting the keywords in the page content, and repairing 4XX responses. The Core Web Vitals failure can be improved by deferring or removing render-blocking files, including the Vimeo player and first-party CSS and jQuery, and by removing unused CSS and JavaScript."
             },
             "story": {
                 "eyebrow": "Technical SEO",
                 "tldr": [
-                    "I audited danceworksmke.org for Danceworks, Inc. and prepared the findings presentation in February 2026.",
-                    "The site already had valid sitemaps, SSL, and strong mobile accessibility. The first fixes I recommended were 77 broken links from other sites, 24 keywords missing from the pages, and Core Web Vitals scores that failed on desktop and mobile."
+                    "Danceworks is a Milwaukee nonprofit. People use danceworksmke.org to find classes, performances, and ways to support the organization. I audited the site's technical SEO.",
+                    "Inbound links from other sites were broken. Configured keywords never appeared on the pages. Desktop and mobile both failed Core Web Vitals. Those problems can be improved with 301 redirects, putting the keywords in the page content, and repairing 4XX responses. The Core Web Vitals failure can be improved by deferring or removing render-blocking files, including the Vimeo player and first-party CSS and jQuery, and by removing unused CSS and JavaScript."
                 ],
                 "facts": [
                     {
                         "label": "My role",
-                        "value": "Technical SEO auditor and presenter."
+                        "value": "Technical SEO auditor."
                     },
                     {
                         "label": "Timeline",
@@ -689,7 +988,7 @@
                         "quote": "Founded in 1992, the mission of Danceworks, Inc., a 501(c)(3) nonprofit, is to enhance joy, health and creativity by engaging the community through dance.",
                         "paragraphs": [
                             "Danceworks describes its vision as a source for arts education and community collaborations, and its purpose as inspiring lifelong interest and participation in the arts.",
-                            "This was my UXD3050 technical SEO audit. I used crawl, index, link, metadata, speed, mobile, and security checks, then prepared a presentation of the recommendations for Danceworks. I did not change the live site."
+                            "I audited the site in February 2026. I checked crawl, index, links, metadata, speed, mobile use, and security. I did not change the live site."
                         ]
                     },
                     {
@@ -723,24 +1022,25 @@
                     {
                         "id": "final-product",
                         "label": "Final product",
-                        "title": "The audit and a 12-slide presentation",
+                        "title": "What to keep and what to fix",
                         "images": [
                             {
                                 "src": "/images/danceworks-2.jpg",
-                                "alt": "Closing slide. Strengths listed are sitemaps, SSL certification, and accessibility. Items that need improvement are 4XX errors, Core Web Vitals performance, code efficiency, keywords, and broken links."
+                                "alt": "Strengths listed are sitemaps, SSL certification, and accessibility. Items that need improvement are 4XX errors, Core Web Vitals performance, code efficiency, keywords, and broken links."
                             }
                         ],
                         "paragraphs": [
-                            "The presentation lists sitemaps, SSL certification, and accessibility as strengths. It lists 4XX errors, Core Web Vitals performance, code efficiency, keywords, and broken links as the items to improve.",
+                            "Keep the sitemaps, the SSL certification, and the mobile accessibility. Fix the 4XX responses, the Core Web Vitals scores, unused CSS and JavaScript, the 24 keywords, and the 77 broken links from other sites.",
                             "Each recommendation included a check. Recrawl after the redirects and the keyword updates. Rerun PageSpeed Insights after the render-blocking files are deferred or removed."
                         ]
                     },
                     {
                         "id": "impact",
                         "label": "Impact",
-                        "title": "What to fix first",
+                        "title": "What a visitor still runs into",
                         "paragraphs": [
-                            "The audit did not change the live site. It gave Danceworks a specific order of work: 301 redirects for the 77 inbound broken links, the 24 keywords placed in the page content, repairs for the 6 internal 404s and the other 4XX responses, and less render-blocking CSS and JavaScript so the Core Web Vitals scores can pass."
+                            "I did not change the live site. Until Danceworks makes the changes, a person can still follow a broken link from another site, land on a page that never uses the 24 configured keywords, or wait on a page that failed Core Web Vitals.",
+                            "The order of work is 301 redirects for the 77 inbound broken links, the 24 keywords placed in the page content, repairs for the 6 internal 404s and the other 4XX responses, and less render-blocking CSS and JavaScript so the Core Web Vitals scores can pass."
                         ],
                         "stats": [
                             {
@@ -802,113 +1102,155 @@
             "topics": [
                 "user_research",
                 "accessibility",
-                "product_strategy",
                 "product_design",
                 "stakeholder_interviews"
             ],
             "images": [
                 {
-                    "src": "/images/discoveryworld-1.png",
-                    "alt": "Discovery World"
-                },
-                {
-                    "src": "/images/discoveryworld-2.png",
-                    "alt": "Discovery World"
+                    "src": "/images/discovery-world/01-title.jpg",
+                    "alt": "Title slide for The Aha! AI Project. The Discovery World logo is at the top left. The Explor mark is at the right."
                 }
             ],
-            "presentation": "/pdfs/discovery-world.pdf",
+            "presentation": "",
             "awards": 1,
             "impact": {
-                "value": null,
-                "description": "2nd place in the MSOE AI Club Discovery World hackathon"
+                "value": "47%",
+                "description": "of Discovery World's customers. The work improves accessibility for them."
             },
             "case_study": {
-                "context": "Discovery World wanted a cost-effective, technology-based way to improve exhibit accessibility. During a 50-hour MSOE AI Club hackathon, our team explored a solution designed to require little effort from visitors.",
-                "my_role": "UX researcher and designer; presentation creator.",
+                "context": "Discovery World is Milwaukee's science and technology center. Exhibit text was in English only. Paragraphs were often very long and placed high. Kids have short attention spans, and kids of different ages have different reading comprehension. Milwaukee is a diverse city, and tourists who come from other places may stop by.",
+                "my_role": "Lead UX designer and researcher.",
                 "action": [
                     {
-                        "action_title": "Accessibility research",
-                        "action_description": "Visited Discovery World to observe and test existing accessibility tools, consulted stakeholders, and identified visitor needs and underrepresented groups the concept could serve."
+                        "action_title": "User experience",
+                        "action_description": "I led the UX design and research. We visited Discovery World, interviewed workers and customers about accessibility, brainstormed accessibility features, sketched wireframes, and made a medium-fidelity prototype in Figma."
                     },
                     {
-                        "action_title": "Solution design and prototyping",
-                        "action_description": "Sketched and wireframed a low-cost concept, then prototyped a chatbot that uses Bluetooth repeaters to locate visitors and tailor exhibit information to different ages."
+                        "action_title": "CRISP-DM",
+                        "action_description": "We reviewed the data Discovery World gave us, converted that data to Markdown, and wrote prompts from it. We followed a CRISP-DM cycle so the guide could answer from the exhibit material."
                     },
                     {
-                        "action_title": "Presentation and handoff",
-                        "action_description": "Documented the design process in a presentation and handed the prototype to software engineers for implementation."
+                        "action_title": "The phone guide",
+                        "action_description": "The prototype welcomes the visitor, asks their age, and starts them through the exhibits. At the climate exhibit they can type a question. The reading level is generated for that age. English, Spanish, and French are supported. The phone connects over Bluetooth, so the visitor does not line it up with a QR code or an NFC tag. Text to speech uses the phone's own speech, and haptic touch gives a physical cue."
                     }
                 ],
-                "result": "The team earned second place with a seamless, cost-effective accessibility concept that was easy to implement and required little to no effort from visitors.",
-                "summary": "Designed an accessible, age-aware exhibit chatbot for Discovery World with the MSOE AI Club."
+                "result": "The Aha! AI Project is a phone guide for the exhibits. A visitor can ask a question, hear the answer, and read it at their level, in English, Spanish, or French. The guide improves accessibility for 47% of Discovery World's customers. 47% of tickets are purchased for a minor. We built it in 50 hours at HacksGiving 2024, and we won second place. Discovery World is a non-profit. Each exhibit we added costs approximately $5.00. The backend ran on an MSOE laptop. There is no separate visitor device to maintain, and there are no paid third-party API calls.",
+                "summary": "I led UX design and research for a phone guide at Discovery World, Milwaukee's science and technology center. Exhibit text was in English only. Paragraphs were often very long and placed high, and kids of different ages read at different levels. The Aha! AI Project lets a visitor ask a question, hear the answer, and read it at a reading level generated for their age, in English, Spanish, or French. The phone connects over Bluetooth, so they do not line it up with a QR code or an NFC tag. Text to speech uses the phone's own speech, and haptic touch gives a physical cue."
             },
             "story": {
-                "eyebrow": "MSOE AI Club",
+                "eyebrow": "Discovery World",
                 "tldr": [
-                    "Designed an accessible, age-aware exhibit chatbot for Discovery World with the MSOE AI Club.",
-                    "The team earned second place with a low-cost concept designed to require little effort from visitors."
+                    "I led UX design and research for a phone guide at Discovery World, Milwaukee's science and technology center. Exhibit text was in English only. Paragraphs were often very long and placed high, and kids of different ages read at different levels.",
+                    "The Aha! AI Project lets a visitor ask a question, hear the answer, and read it at a reading level generated for their age, in English, Spanish, or French. The phone connects over Bluetooth, so they do not line it up with a QR code or an NFC tag. Text to speech uses the phone's own speech, and haptic touch gives a physical cue."
                 ],
                 "facts": [
                     {
                         "label": "My role",
-                        "value": "UX researcher and designer; presentation creator."
+                        "value": "Lead UX designer and researcher."
+                    },
+                    {
+                        "label": "Teammates",
+                        "value": "Alexander Lopez, Mazen Hamid, Noah Nieberle, Patrick Rafferty, and Travis Jankowski."
                     },
                     {
                         "label": "Timeline",
-                        "value": "50 hours"
+                        "value": "50 hours at HacksGiving 2024"
                     },
                     {
-                        "label": "Team",
-                        "value": "MSOE AI Club"
+                        "label": "Place",
+                        "value": "Second place"
                     }
                 ],
                 "sections": [
                     {
                         "id": "background",
                         "label": "Background",
-                        "title": "Fifty hours at Discovery World",
+                        "title": "A phone guide for the exhibits",
                         "paragraphs": [
-                            "The project ran for 50 hours with the MSOE AI Club."
+                            "Discovery World is Milwaukee's science and technology center. The explanation in the room was the exhibit panel. I led the UX design and research for a phone guide, The Aha! AI Project.",
+                            "We built it in 50 hours at HacksGiving 2024, and we won second place."
                         ]
                     },
                     {
                         "id": "problem",
                         "label": "Problem",
-                        "title": "Exhibits that more people can use",
+                        "title": "English-only text, and text that is hard to read",
+                        "images": [
+                            {
+                                "src": "/images/discovery-world/04-problem.jpg",
+                                "alt": "Language barriers listed are English-only text, a diverse city, and tourists. Age barriers listed are long paragraphs placed high, short attention spans, and different reading levels. A photo shows a lake-effect snow exhibit panel."
+                            }
+                        ],
                         "paragraphs": [
-                            "Discovery World needed a cost-effective, technology-based way to make exhibits more accessible."
+                            "Exhibit text was in English only. Milwaukee is a diverse city, and tourists who come from all over the world may stop by.",
+                            "Paragraphs were often very long and placed in high locations. Kids have short attention spans, and kids of different ages have different reading comprehension skill levels."
                         ]
                     },
                     {
                         "id": "process",
                         "label": "Process",
-                        "title": "Watch first, then prototype",
+                        "title": "A visit, interviews, and a Figma prototype",
+                        "images": [
+                            {
+                                "src": "/images/discovery-world/06-user-experience.jpg",
+                                "alt": "User experience process. The list is a visit to Discovery World, interviews with workers and customers about accessibility, brainstorming, sketching, and a medium-fidelity Figma prototype. Photos show small objects on a table and a page of phone sketches."
+                            },
+                            {
+                                "src": "/images/discovery-world/08-crisp-dm.jpg",
+                                "alt": "CRISP-DM. The bullets are a visit to Discovery World, reviewed data, data converted to Markdown, and prompts created from that data. A cycle diagram sits on the right."
+                            }
+                        ],
                         "subsections": [
                             {
-                                "title": "Accessibility research and prototyping",
-                                "body": "Observed visitors using existing accessibility tools, consulted stakeholders, identified user needs, and prototyped a Bluetooth-locator chatbot with age-adjusted exhibit responses."
+                                "title": "User experience",
+                                "body": "I led the UX design and research. We visited Discovery World, interviewed workers and customers about accessibility, brainstormed accessibility features, sketched wireframes, and made a medium-fidelity prototype in Figma."
+                            },
+                            {
+                                "title": "CRISP-DM",
+                                "body": "We reviewed the data Discovery World gave us, converted that data to Markdown, and wrote prompts from it. We followed a CRISP-DM cycle so the guide could answer from the exhibit material."
                             }
                         ]
                     },
                     {
                         "id": "final-product",
                         "label": "Final product",
-                        "title": "A chatbot that meets the visitor's age",
+                        "title": "A phone guide for the exhibits",
+                        "images": [
+                            {
+                                "src": "/images/discovery-world/07-prototype.jpg",
+                                "alt": "Five phone screens for The Aha! AI Project. The first welcomes the visitor. The second asks how old you are. The third says the visitor is set and can start the exhibit journey. The fourth shows a person walking with a phone. The fifth is The Climate Exhibit chat, with an Ask Anything field."
+                            },
+                            {
+                                "src": "/images/discovery-world/09-personalization.jpg",
+                                "alt": "Personalization. A visitor can ask the AI any question. That means less required reading and encourages exploration, and the AI knows interests. The age section lists an AI-generated reading level."
+                            },
+                            {
+                                "src": "/images/discovery-world/10-accessibility.jpg",
+                                "alt": "Accessibility. English, Spanish, and French are supported. Bluetooth does not require lining a device up with a QR code or an NFC tag. Text to speech uses the phone's TTS, and haptic touch is listed for people with disabilities."
+                            },
+                            {
+                                "src": "/images/discovery-world/12-build-cost.jpg",
+                                "alt": "Build cost. Discovery World is a non-profit and each exhibit costs about $5.00. The backend ran on an MSOE laptop, with no user-facing devices to maintain and no paid third-party API calls."
+                            }
+                        ],
                         "paragraphs": [
-                            "The concept was a Bluetooth-locator chatbot with age-adjusted exhibit responses, designed to require little effort from visitors."
+                            "The prototype welcomes the visitor, asks their age, and starts them walking through the exhibits. At the climate exhibit, they can type a question.",
+                            "A visitor can ask the AI any question, so they do not have to read the long panel. The guide uses their interests. It generates a reading level for their age, so a child can read the answer and move through the exhibit.",
+                            "English, Spanish, and French are supported. The phone connects over Bluetooth, so the visitor does not line it up with a QR code or an NFC tag. Text to speech uses the phone's own speech. Haptic touch gives a physical cue.",
+                            "Discovery World is a non-profit. Each exhibit we added costs approximately $5.00. The backend ran on an MSOE laptop. There is no separate visitor device to maintain, and there are no paid third-party API calls."
                         ]
                     },
                     {
                         "id": "impact",
                         "label": "Impact",
-                        "title": "Second place.",
+                        "title": "Accessibility for 47% of customers",
                         "paragraphs": [
-                            "The team earned second place with a low-cost accessibility concept."
+                            "The work improves accessibility for 47% of Discovery World's customers. 47% of tickets are purchased for a minor."
                         ],
                         "stats": [
                             {
-                                "value": "2nd",
-                                "label": "place in the MSOE AI Club Discovery World hackathon"
+                                "value": "47%",
+                                "label": "of Discovery World's customers. The work improves accessibility for them."
                             }
                         ]
                     }
@@ -938,34 +1280,34 @@
             "presentation": "/pdfs/soap-bottle.pdf",
             "awards": 0,
             "impact": {
-                "value": "2-in-1",
-                "description": "One purchase is the liquid soap and the bar. The pump is bought once. Nothing plastic is left to throw away."
+                "value": null,
+                "description": "The empty bottle is the next bar, so the refill does not leave a container. Nothing plastic is left to throw away."
             },
             "case_study": {
-                "context": "Liquid soap is easy and wasteful. A bar is lower waste, and easy to give up on. Hotels throw away half-used bars every day. Over 14 weeks, the brief was a physical product that could be published.",
+                "context": "Liquid soap is convenient, and the empty bottle is waste. A bar of soap leaves less waste, and people give up on it. Hotels throw away half-used bars every day. The brief, over 14 weeks, was a physical product that could be published.",
                 "my_role": "Project owner, designer, and researcher.",
                 "action": [
                     {
                         "action_title": "Research and concept development",
-                        "action_description": "Completed field and competitive research, sketched early concepts, refined the design digitally, and built a rough clay model."
+                        "action_description": "I completed field and competitive research, sketched early concepts, refined the design digitally, and built a rough clay model."
                     },
                     {
                         "action_title": "3D modeling and mold making",
-                        "action_description": "Created 3D models in SolidWorks and Autodesk Fusion 360, inverted the product design into a mold, and 3D-printed the mold."
+                        "action_description": "I created 3D models in SolidWorks and Autodesk Fusion 360, inverted the product design into a mold, and 3D-printed the mold."
                     },
                     {
                         "action_title": "Material experimentation and iteration",
-                        "action_description": "Collected feedback from peers and professors, tested materials, identified design issues, and refined the product through repeated experiments, including work with flexible TPU molds."
+                        "action_description": "I collected feedback from peers and professors, tested materials, identified design issues, and refined the product through repeated experiments, including work with flexible TPU molds."
                     }
                 ],
-                "result": "A high-fidelity soap bottle: liquid soap inside, and the bottle itself becomes the bar. The pump is bought once and kept, and the material is recycled hotel soap.",
-                "summary": "A hand-soap bottle you use, then wash with. The container is the next bar, so the product leaves no plastic behind."
+                "result": "The prototype is a high-fidelity soap bottle. The liquid soap is inside. When the liquid is gone, the person washes with the bottle, because the bottle is soap. The material is recycled hotel soap, and nothing plastic is left to throw away.",
+                "summary": "I designed a hand-soap bottle for a waste problem. Liquid soap is convenient, and the empty bottle is waste. A bar of soap leaves less waste, and people give up on it. Hotels throw away half-used bars every day. The liquid is inside. When it is gone, the person washes with the bottle, because the bottle is soap made from those discarded hotel bars. The outer pack can be composted. Nothing plastic is left to throw away. Making soap is harder than it looks. Next I would melt the soap on a stovetop, add soap base for a richer consistency, and press the logo with a heated metal stamp."
             },
             "story": {
                 "eyebrow": "Industrial design",
                 "tldr": [
-                    "A hand-soap bottle you use, then wash with. The container is the next bar, so the product leaves no plastic behind.",
-                    "Solo work, 14 weeks, from research through a high-fidelity prototype."
+                    "I designed a hand-soap bottle for a waste problem. Liquid soap is convenient, and the empty bottle is waste. A bar of soap leaves less waste, and people give up on it. Hotels throw away half-used bars every day.",
+                    "The liquid is inside. When it is gone, the person washes with the bottle, because the bottle is soap made from those discarded hotel bars. The outer pack can be composted. Nothing plastic is left to throw away. Making soap is harder than it looks. Next I would melt the soap on a stovetop, add soap base for a richer consistency, and press the logo with a heated metal stamp."
                 ],
                 "facts": [
                     {
@@ -999,9 +1341,9 @@
                         "label": "Problem",
                         "title": "Convenience that leaves a bottle behind",
                         "paragraphs": [
-                            "Liquid soap is easy and wasteful. A bar is lower waste, and easy to give up on. Hotels throw away half-used bars every day."
-                        ],
-                        "quote": "How do you sell zero waste as the more convenient choice?"
+                            "Liquid soap is convenient, and the empty bottle is waste. A bar of soap leaves less waste, and people give up on it. Hotels throw away half-used bars every day.",
+                            "I wanted the lower-waste option to be the one a person would keep using."
+                        ]
                     },
                     {
                         "id": "process",
@@ -1016,19 +1358,19 @@
                         "subsections": [
                             {
                                 "title": "Field and competitive research",
-                                "body": "I started by looking at comparable products and the waste around them, then kept a presentation journal of the decisions as the work moved."
+                                "body": "I looked at comparable products and at the waste around them, and I wrote down each decision as the work moved."
                             },
                             {
                                 "title": "Sketches and a clay model",
-                                "body": "Rough sketches and a clay model settled the form before it went into CAD."
+                                "body": "I used rough sketches and a clay model to settle the form before it went into CAD."
                             },
                             {
                                 "title": "SolidWorks, then Fusion 360",
-                                "body": "A convex body fits the hand and still reads as a bar once the liquid is gone. An embossed earth mark carries the brand."
+                                "body": "I modeled a convex body so it fits the hand. After the liquid is gone, that same form is a bar of soap. An embossed earth mark is pressed into the face."
                             },
                             {
-                                "title": "Critique, kept visible",
-                                "body": "Peers and professors reviewed the work at each pass, and those reviews stayed in the presentation so each decision remained visible."
+                                "title": "Reviews from peers and professors",
+                                "body": "Peers and professors reviewed the work at each pass. I kept those notes with the decisions."
                             },
                             {
                                 "title": "A mold, then melted hotel soap",
@@ -1039,8 +1381,8 @@
                     {
                         "id": "final-product",
                         "label": "Final product",
-                        "title": "The bottle is the next bar",
-                        "quote": "Have liquid hand soap inside of the bottle and use the bottle itself once the liquid is gone.",
+                        "title": "Liquid first, then the bottle",
+                        "quote": "The liquid hand soap goes inside the bottle. Once the liquid is gone, the bottle itself is the soap.",
                         "images": [
                             {
                                 "src": "/images/soapbottle-product-angles.jpg",
@@ -1055,15 +1397,9 @@
                     {
                         "id": "impact",
                         "label": "Impact",
-                        "title": "What the purchase actually is",
+                        "title": "Nothing plastic is left",
                         "paragraphs": [
-                            "The customer buys a new soap bottle and keeps the pump. The empty bottle is the next bar, so the refill does not leave a container. The material is soap a hotel would have discarded, and the outer pack can be composted."
-                        ],
-                        "stats": [
-                            {
-                                "value": "2-in-1",
-                                "label": "One purchase is the liquid soap and the bar. The pump is bought once. Nothing plastic is left to throw away."
-                            }
+                            "When the liquid is gone, the person washes with the bottle, so the refill does not leave a container. The material is soap a hotel would have discarded, and the outer pack can be composted. Nothing plastic is left to throw away."
                         ]
                     },
                     {

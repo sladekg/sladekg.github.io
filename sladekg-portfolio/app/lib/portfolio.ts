@@ -59,6 +59,7 @@ export type Project = {
   };
   case_study: CaseStudy;
   images: { src: string; alt: string }[];
+  cardImage?: { src: string; alt: string };
   presentation: string;
   story?: ProjectStory;
 };

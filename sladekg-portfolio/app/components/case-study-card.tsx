@@ -9,9 +9,11 @@ type CaseStudyCardProps = {
 };
 
 export default function CaseStudyCard({ project }: CaseStudyCardProps) {
-  const cover = project.images.find((image) =>
-    /\.(png|jpe?g|webp|avif)$/i.test(image.src),
-  );
+  const cover =
+    project.cardImage ??
+    project.images.find((image) =>
+      /\.(png|jpe?g|webp|avif)$/i.test(image.src),
+    );
   const [showCover, setShowCover] = useState(Boolean(cover));
   const impact = `${project.impact.value ? `${project.impact.value} ` : ""}${project.impact.description}`;
 

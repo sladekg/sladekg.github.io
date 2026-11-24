@@ -586,7 +586,8 @@ textarea:focus-visible {
 .card-frame img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center center;
 }
 
 .card-initials {
@@ -2560,30 +2561,48 @@ textarea:focus-visible {
 
   .story-nav {
     position: sticky;
-    top: 106px;
+    top: 0;
     z-index: 15;
     display: flex;
     align-items: center;
+    flex-wrap: nowrap;
     gap: 14px;
     width: 100%;
+    min-width: 0;
     padding: 12px 6vw;
     border-bottom: 1px solid var(--line);
     background: rgb(251 248 240 / 94%);
     backdrop-filter: blur(12px);
   }
 
+  .story-nav .story-back {
+    flex: 0 0 auto;
+  }
+
   .story-nav-list {
     display: flex;
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    align-items: center;
     gap: 16px;
+    min-width: 0;
     overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
   }
 
   .story-nav-list a {
     flex: 0 0 auto;
+    white-space: nowrap;
   }
 
   .story-column {
     padding: 8px 6vw 0;
+  }
+
+  .story-section {
+    scroll-margin-top: 76px;
   }
 
   .story-facts {
