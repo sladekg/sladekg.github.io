@@ -274,19 +274,34 @@ export default function Home() {
           <div className="about-copy">
             <p className="section-kicker">About Me</p>
             <h2 id="about-title">
-              Lorem ipsum dolor sit amet
+              About Me
               <span className="heading-period">.</span>
             </h2>
             <p className="about-intro">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+              Hi there! My name is Gabrielle Sladek, and I am a UX program
+              graduate at the Milwaukee School of Engineering. I am a Product
+              Design and UX Strategy specialist, excelling in leadership and
+              striving to create personal connections with fellow workers and
+              consumers.
             </p>
             <p className="about-detail">
-              Duis aute irure dolor in reprehenderit in voluptate velit esse
-              cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-              cupidatat non proident, sunt in culpa qui officia deserunt mollit
-              anim id est laborum.
+              I was born and raised in northcentral Wisconsin. In my free time
+              I enjoy reading, drawing, snowshoeing, knitting, exercising, and
+              baking.
+            </p>
+            <p className="about-detail">
+              I recently obtained a minor in psychology as well as a minor in
+              technical communications. I have been driven through leadership
+              roles inside and outside of my college community. I am currently
+              a sister of the Alpha Omega Epsilon professional sorority, and a
+              Society of Women Engineers national member.
+            </p>
+            <p className="about-detail">
+              My passion for sustainability and accessibility in user
+              experience allows me to bring intuitive ideas to better products
+              in our society. My creativity and communication skills make me an
+              excellent candidate for team projects and jobs. Explore my
+              projects to learn more about me.
             </p>
             <a className="about-contact-link" href="#contact">
               Let&apos;s connect
@@ -297,7 +312,7 @@ export default function Home() {
             <span className="about-card-mark" aria-hidden="true">
               GMS<span>.</span>
             </span>
-            <p className="about-card-kicker">Lorem ipsum dolor sit amet</p>
+            <p className="about-card-kicker">Product design and UX strategy</p>
             <ul className="about-focus-list">
               <li>Product design</li>
               <li>Product strategy</li>
