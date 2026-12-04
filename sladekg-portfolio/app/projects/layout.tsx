@@ -28,7 +28,6 @@ export default function ProjectsLayout({
             </Link>
           </div>
         </nav>
-        <span className="hero-location">Working everywhere</span>
       </div>
       {children}
       <footer className="project-page-footer">

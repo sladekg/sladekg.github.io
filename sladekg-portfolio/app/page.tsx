@@ -6,6 +6,7 @@ import MobileNav from "./components/mobile-nav";
 import type { Project } from "./lib/portfolio";
 
 const contactEmail = "gabriellemsladek@gmail.com";
+const resumePdfHref = "/pdfs/gabrielle-sladek-resume-2026.pdf";
 
 const categories = [
   { id: "product_design", label: "Product design", number: "01" },
@@ -136,7 +137,6 @@ export default function Home() {
           </a>
           <MobileNav />
         </div>
-        <span className="hero-location">Working everywhere</span>
       </div>
 
       <div className="landing-shell">
@@ -199,16 +199,12 @@ export default function Home() {
         </div>
       </nav>
 
-      <section className="work-section" aria-labelledby="work-title">
+      <section className="work-section" id="work" aria-labelledby="work-title">
         <div className="section-heading">
           <div>
-            <p className="section-kicker" id="work">My Work</p>
             <h2 id="work-title">
               A few things I&apos;ve made<span className="heading-period">.</span>
             </h2>
-            <p className="section-deck work-intro">
-              What I&apos;ve been up to lately.
-            </p>
           </div>
         </div>
 
@@ -272,7 +268,6 @@ export default function Home() {
       >
         <div className="about-layout">
           <div className="about-copy">
-            <p className="section-kicker">About Me</p>
             <h2 id="about-title">
               About Me
               <span className="heading-period">.</span>
@@ -333,23 +328,15 @@ export default function Home() {
         aria-labelledby="contact-title"
       >
         <div className="contact-heading">
-          <p className="section-kicker">Contact me</p>
           <h2 id="contact-title">
             Let&apos;s make something meaningful
             <span className="heading-period">.</span>
           </h2>
-          <p className="section-deck contact-intro">
-            Stick around and reach out!
-          </p>
         </div>
 
         <div className="contact-grid">
           <div className="contact-form-panel">
             <h3>Send me a note</h3>
-            <p className="contact-panel-copy">
-              Fill out the form and your email app will open with your message
-              ready to send.
-            </p>
             <form className="contact-form" onSubmit={handleContactSubmit}>
               <label htmlFor="contact-name">Your name</label>
               <input
@@ -390,41 +377,23 @@ export default function Home() {
 
           <div className="resume-panel">
             <div className="resume-panel-heading">
-              <div>
-                <p className="section-kicker">A little more about me</p>
-                <h3>Resume</h3>
-              </div>
-              <span className="resume-format">PDF</span>
+              <h3>Resume</h3>
             </div>
-            <div
-              className="resume-preview"
-              role="img"
-              aria-label="Preview placeholder for Gabrielle Sladek's resume PDF"
+            <div className="resume-preview">
+              <iframe
+                className="resume-iframe"
+                src={resumePdfHref}
+                title="Gabrielle Sladek resume"
+              />
+            </div>
+            <a
+              className="contact-submit"
+              href={resumePdfHref}
+              rel="noopener noreferrer"
+              target="_blank"
             >
-              <div className="resume-paper" aria-hidden="true">
-                <span className="resume-paper-name">Gabrielle Sladek</span>
-                <span className="resume-paper-role">
-                  Product Designer &amp; Strategist
-                </span>
-                <span className="resume-paper-rule" />
-                <span className="resume-paper-label">EXPERIENCE</span>
-                <span className="resume-paper-lines" />
-                <span className="resume-paper-lines resume-paper-lines-short" />
-                <span className="resume-paper-label">EDUCATION</span>
-                <span className="resume-paper-lines" />
-                <span className="resume-paper-lines resume-paper-lines-short" />
-              </div>
-              <span className="resume-placeholder-label">
-                Resume PDF coming soon
-              </span>
-            </div>
-            <p className="resume-note">
-              The PDF will be available here soon. In the meantime, feel free
-              to get in touch.
-            </p>
-            <button className="resume-button" type="button" disabled>
-              Resume PDF coming soon
-            </button>
+              Download resume PDF
+            </a>
           </div>
         </div>
       </section>
@@ -433,7 +402,6 @@ export default function Home() {
         <a className="footer-mark" href="#top">
           Gabrielle Sladek<span>.</span>
         </a>
-        <p>Good work happens when we make it together.</p>
         <a className="footer-top" href="#top">
           Back to the beginning
         </a>

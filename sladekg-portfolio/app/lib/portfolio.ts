@@ -61,6 +61,8 @@ export type Project = {
   images: { src: string; alt: string }[];
   cardImage?: { src: string; alt: string };
   presentation: string;
+  presentationLabel?: string;
+  prototype?: string;
   story?: ProjectStory;
 };
 

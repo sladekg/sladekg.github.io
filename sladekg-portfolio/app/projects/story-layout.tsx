@@ -348,13 +348,13 @@ export default function StoryLayout({ project }: StoryLayoutProps) {
           </div>
           {project.images[0] && (
             <figure className="story-cover">
-              <Image
+              {/* Native img keeps the file's real aspect ratio; next/image width/height props were forcing a square crop on wide posters. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
                 src={project.images[0].src}
                 alt={project.images[0].alt}
-                width={720}
-                height={720}
-                sizes="(max-width: 760px) 88vw, 720px"
-                priority
+                fetchPriority="high"
+                decoding="async"
               />
             </figure>
           )}
@@ -419,6 +419,17 @@ export default function StoryLayout({ project }: StoryLayoutProps) {
                     ))}
                   </div>
                 )}
+                {section.id === "process" && project.prototype && (
+                  <a
+                    className="project-presentation-link"
+                    href={project.prototype}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span>Open the medium-fidelity prototype</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                )}
                 {section.id === "final-product" && project.presentation && (
                   <a
                     className="project-presentation-link"
@@ -426,7 +437,10 @@ export default function StoryLayout({ project }: StoryLayoutProps) {
                     target="_blank"
                     rel="noreferrer"
                   >
-                    <span>Explore the full presentation</span>
+                    <span>
+                      {project.presentationLabel ??
+                        "Explore the full presentation"}
+                    </span>
                     <span aria-hidden="true">↗</span>
                   </a>
                 )}

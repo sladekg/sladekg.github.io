@@ -275,6 +275,10 @@ textarea:focus-visible {
   gap: 24px;
 }
 
+.project-page .hero-meta::after {
+  content: "";
+}
+
 .project-main-nav {
   justify-self: center;
 }
@@ -292,10 +296,6 @@ textarea:focus-visible {
   font-weight: 550;
   text-align: center;
   text-transform: none;
-}
-
-.project-page .hero-location {
-  justify-self: end;
 }
 
 .folder-nav-inner {
@@ -337,7 +337,6 @@ textarea:focus-visible {
 .folder-tab,
 .retry-button,
 .contact-submit,
-.resume-button,
 .back-to-projects,
 .project-card-link,
 .presentation-link,
@@ -451,7 +450,7 @@ textarea:focus-visible {
 }
 
 .section-heading h2 {
-  margin: 8px 0 0;
+  margin: 0;
   font-family: var(--font-dm-serif-display), serif;
   font-size: clamp(58px, 8vw, 104px);
   font-weight: 400;
@@ -928,17 +927,9 @@ textarea:focus-visible {
   letter-spacing: -0.04em;
 }
 
-.site-footer p,
 .footer-top {
   color: var(--muted);
   font-size: 10px;
-}
-
-.site-footer p {
-  margin: 0;
-}
-
-.footer-top {
   flex-shrink: 0;
 }
 
@@ -958,7 +949,7 @@ textarea:focus-visible {
 
 .about-copy h2 {
   max-width: 650px;
-  margin: 10px 0 20px;
+  margin: 0 0 20px;
   font-family: var(--font-dm-serif-display), serif;
   font-size: clamp(52px, 7vw, 88px);
   font-weight: 400;
@@ -1063,13 +1054,9 @@ textarea:focus-visible {
   margin-bottom: 42px;
 }
 
-.contact-heading .section-kicker {
-  color: #fff2ac;
-}
-
 .contact-heading h2 {
   max-width: 720px;
-  margin: 10px 0 0;
+  margin: 0;
   font-family: var(--font-dm-serif-display), serif;
   font-size: clamp(50px, 7vw, 84px);
   font-weight: 400;
@@ -1079,15 +1066,10 @@ textarea:focus-visible {
   color: #fffaf0;
 }
 
-.contact-panel-copy,
 .resume-note {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.8;
-}
-
-.contact-intro {
-  color: #e9e8ff;
 }
 
 .contact-grid {
@@ -1117,10 +1099,6 @@ textarea:focus-visible {
   font-size: 30px;
   font-weight: 400;
   letter-spacing: -0.04em;
-}
-
-.contact-panel-copy {
-  margin: 8px 0 24px;
 }
 
 .contact-form {
@@ -1188,6 +1166,13 @@ textarea:focus-visible {
   color: var(--green);
 }
 
+.resume-panel > .contact-submit {
+  align-self: flex-start;
+  margin-top: 24px;
+  margin-bottom: 4px;
+  text-decoration: none;
+}
+
 .contact-email {
   display: inline-block;
   margin-top: 20px;
@@ -1209,31 +1194,112 @@ textarea:focus-visible {
   margin-bottom: 20px;
 }
 
-.resume-panel-heading .section-kicker {
-  margin-bottom: 7px;
-}
-
-.resume-format {
-  padding: 6px 9px;
-  border: 1px solid #c7cabe;
-  border-radius: 999px;
-  color: var(--green);
-  font-size: 9px;
-  font-weight: 650;
-  letter-spacing: 0.1em;
-}
-
 .resume-preview {
   position: relative;
-  display: grid;
-  min-height: 276px;
   overflow: hidden;
-  place-items: center;
   border: 1px solid #e2e0d5;
   border-radius: 10px 26px 10px 26px;
-  background:
-    radial-gradient(ellipse at 50% 55%, #e2e2d7 0 28%, transparent 28.5%),
-    #e9e8df;
+  background: #e9e8df;
+}
+
+.resume-iframe {
+  display: block;
+  width: 100%;
+  height: min(72vh, 640px);
+  min-height: 480px;
+  border: 0;
+  background: #fffefa;
+}
+
+.resume-scroll {
+  max-height: 360px;
+  padding: 18px 16px 20px;
+  overflow-y: auto;
+  background: #fffefa;
+}
+
+.resume-scroll-name {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 18px;
+  letter-spacing: -0.04em;
+}
+
+.resume-scroll-tagline {
+  margin: 6px 0 14px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.resume-scroll-label {
+  margin: 12px 0 8px;
+  color: var(--green);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.resume-entry-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resume-entry + .resume-entry {
+  margin-top: 10px;
+}
+
+.resume-entry-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+}
+
+.resume-entry-dates {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.resume-entry-title {
+  font-size: 10px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+
+.resume-entry-org,
+.resume-entry-detail {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.resume-bullets {
+  margin: 6px 0 0;
+  padding-left: 14px;
+  color: #5c5e56;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.resume-bullets li + li {
+  margin-top: 3px;
+}
+
+.resume-skills {
+  margin: 0;
+  color: #5c5e56;
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.resume-source-link {
+  color: var(--green);
+  text-underline-offset: 3px;
 }
 
 .resume-paper {
@@ -1307,18 +1373,6 @@ textarea:focus-visible {
 
 .resume-note {
   margin: 16px 0;
-}
-
-.resume-button {
-  align-self: flex-start;
-  min-height: 42px;
-  padding: 10px 15px;
-  border: 1px solid #c9c9bd;
-  border-radius: 999px;
-  background: transparent;
-  color: #888a7f;
-  cursor: not-allowed;
-  font-size: 10px;
 }
 
 .project-hero {
@@ -1835,10 +1889,6 @@ textarea:focus-visible {
     font-size: 8px;
   }
 
-  .hero-location {
-    display: none;
-  }
-
   .hero-name {
     font-size: clamp(53px, 12vw, 86px);
   }
@@ -1859,6 +1909,10 @@ textarea:focus-visible {
   .project-page .hero-meta {
     grid-template-columns: minmax(0, 1fr);
     gap: 10px 14px;
+  }
+
+  .project-page .hero-meta::after {
+    display: none;
   }
 
   .project-main-nav {
@@ -2116,9 +2170,21 @@ textarea:focus-visible {
 
 .story-cover {
   margin: 28px 0 0;
+  overflow: visible;
 }
 
-.story-cover img,
+.story-cover img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center top;
+  border-radius: 12px 28px 12px 28px;
+  border: 1px solid var(--line);
+  background: #fffdf8;
+}
+
 .story-figure img {
   display: block;
   width: 100%;

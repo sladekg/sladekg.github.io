@@ -1068,33 +1068,183 @@
                 "stakeholder_interviews",
                 "product_design"
             ],
+            "cardImage": {
+                "src": "/images/pidgen-logo.png",
+                "alt": "PIDgen circular emblem with a stylized pigeon whose wings show circuit-like lines, a light blue upward arrow, and an orange gear on a blue gradient."
+            },
             "images": [
                 {
-                    "src": "/images/pidgen-1.png",
-                    "alt": "PIDGen"
+                    "src": "/images/pidgen-poster-full.png",
+                    "alt": "Full PIDgen capstone poster: L&S Electric and MSOE branding, problem statement, system architecture, HMI, hardware prototype, standards, CTQs, and conclusion."
                 },
                 {
                     "src": "/images/pidgen-2.png",
-                    "alt": "PIDGen"
+                    "alt": "PIDgen poster system overview. It shows the orchestration service, machine learning service, IO service, and HMI services that connect the Next.js server, reinforcement learning agent, Simulink, and the web interface."
+                },
+                {
+                    "src": "/images/pidgen-3.png",
+                    "alt": "PIDgen poster hardware prototype, project standards, critical-to-quality requirements, and conclusion on automated tuning for L&S Electric."
                 }
             ],
             "presentation": "/pdfs/pidgen.pdf",
+            "presentationLabel": "View the capstone poster we shared with sponsors and faculty",
+            "prototype": "https://www.figma.com/proto/sfxzzd8R1cNytdwlJZIvIn/PIDgen-UI-Low-Med-Fidelity?node-id=123-1228&t=ozcEa7CGcH9iWAbH-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=209%3A935",
             "awards": 0,
             "impact": {
-                "value": "0",
-                "description": "Results coming soon"
+                "value": null,
+                "description": "Commissioning engineers get a portable, standards-based way to tune governors and excitation systems with clearer approval steps, less subjective guesswork, and an HMI sponsors already trust for day-to-day work."
             },
             "case_study": {
-                "context": "Lorem ipsum",
-                "my_role": "Lorem ipsum",
+                "context": "L & S Electric, Inc. sponsored MSOE Team 14 to build PIDgen, a portable system that automates and optimizes PID tuning for hydro turbine-generator governors and excitation systems. Tuning is safety-critical work: an experienced engineer can spend up to three days on one plant, and poor tuning reduces grid stability, operational efficiency, and equipment life. The system uses reinforcement learning on a Jetson Orin Nano, plant IO through MATLAB and Simulink, and a web HMI that runs on local hardware without internet access, aligned with IEEE governor and excitation models.",
+                "my_role": "UX designer and researcher.",
                 "action": [
                     {
-                        "action_title": "Project work",
-                        "action_description": "Lorem ipsum"
+                        "action_title": "Stakeholder research and personas",
+                        "action_description": "I started with L & S Electric documentation and interviewed electrical engineers. I identified four main user groups and built personas so the team could agree on who would use the HMI during commissioning and tuning."
+                    },
+                    {
+                        "action_title": "Flows, sketches, and Figma prototypes",
+                        "action_description": "I mapped HMI navigation and the physical tuning workflow in Figma and FigJam, sketched login, tuning, and configuration concepts, and carried the design through interactive medium-fidelity prototypes. I placed Bode plots on the tuning pages and split configuration into control parameters and turbine parameters after sponsor feedback."
+                    },
+                    {
+                        "action_title": "Industrial HMI and access design",
+                        "action_description": "I designed branding, layout, and interaction patterns for a high-stakes industrial UI. I followed L & S HMI guidelines for contrast, clear controls, and uncluttered screens. I designed login tiers, a three-step approval path for applying new PID values, and interaction feedback such as loading states during automated tuning."
+                    },
+                    {
+                        "action_title": "Validation and documentation",
+                        "action_description": "I ran weekly reviews with sponsors and electrical engineers, checked the UI against L & S HMI standards, and captured screenshots and usability requirements in the system requirements document. I also designed the capstone poster layout for presentations to L & S stakeholders, MSOE faculty, and visitors at the Milwaukee senior design showcase."
                     }
                 ],
-                "result": "Lorem ipsum",
-                "summary": "Lorem ipsum"
+                "result": "PIDgen delivers a web HMI on the device, a reinforcement learning agent that proposes P, I, and D values, and IO that exchanges real-time turbine data with Simulink models. Sponsor Terry said the interface was intuitive, clear, and easy to navigate. I delivered Figma prototypes ready for the software engineer to implement, and the team confirmed the IO service could process live Simulink values. Field trials and full hardware deployment continue in the second semester.",
+                "summary": "I designed the HMI for PIDgen, an MSOE senior design project sponsored by L & S Electric. Tuning governor and excitation PID controllers on hydro plants is slow, subjective, and safety-critical. I interviewed engineers, built personas and user flows, and prototyped the interface in Figma against L & S HMI standards. Sponsors validated the UI as intuitive, clear, and easy to navigate. The work is meant to give commissioning engineers a portable, standards-based way to tune plants with less guesswork and clearer approval before parameters go live."
+            },
+            "story": {
+                "eyebrow": "L & S Electric",
+                "tldr": [
+                    "I designed the HMI for PIDgen, an MSOE senior design project sponsored by L & S Electric. Tuning governor and excitation PID controllers on hydro plants is slow, subjective, and safety-critical work for electrical engineers.",
+                    "I interviewed engineers, built personas and user flows, and prototyped the interface in Figma against L & S HMI standards. Sponsors validated the UI as intuitive, clear, and easy to navigate. I learned how much industrial UX depends on role-based access, explicit approval before parameters go live, and weekly sponsor review."
+                ],
+                "facts": [
+                    {
+                        "label": "My role",
+                        "value": "UX designer and researcher."
+                    },
+                    {
+                        "label": "Teammates",
+                        "value": "Jason Gerding, Travis Jankowski, Alexander Lopez, Patrick Rafferty, and Samuel Schneider."
+                    },
+                    {
+                        "label": "Timeline",
+                        "value": "MSOE CPE and UX senior design, Fall 2025 milestone through May 2026"
+                    },
+                    {
+                        "label": "Tools",
+                        "value": "Figma, FigJam, Microsoft Loop, and L & S Electric HMI standards"
+                    },
+                    {
+                        "label": "Sponsor",
+                        "value": "L & S Electric, Inc. Advisor: Dr. Robert Turney"
+                    },
+                    {
+                        "label": "Presentation",
+                        "value": "L & S Electric stakeholders, MSOE faculty, and visitors at the Milwaukee senior design showcase."
+                    }
+                ],
+                "sections": [
+                    {
+                        "id": "background",
+                        "label": "Background",
+                        "title": "A portable tuner for hydro plants",
+                        "paragraphs": [
+                            "L & S Electric sponsored MSOE Team 14 to design PIDgen, a portable system that automates and optimizes PID tuning for hydro turbine-generator governors and excitation systems. The architecture pairs reinforcement learning, plant IO, and a web HMI that runs on local hardware without internet access.",
+                            "I owned UX for the HMI commissioning engineers use to configure tuning, watch tests and Bode plots, and approve new PID parameters through a multi-step workflow."
+                        ]
+                    },
+                    {
+                        "id": "problem",
+                        "label": "Problem",
+                        "title": "Slow, subjective tuning with real consequences",
+                        "paragraphs": [
+                            "Tuning proportional, integral, and derivative controllers for governors and excitation systems is critical but manual, subjective, and time-consuming. An experienced engineer can spend up to three days on one plant.",
+                            "Poor tuning reduces power grid stability, operational efficiency, and equipment life. L & S engineers need a repeatable process that still respects IEEE governor and excitation models and leaves an audit trail of what changed."
+                        ],
+                        "stats": [
+                            {
+                                "value": "3 days",
+                                "label": "manual tuning time cited on the team poster for an experienced engineer on one plant."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "process",
+                        "label": "Process",
+                        "title": "From interviews to an industrial HMI",
+                        "images": [
+                            {
+                                "src": "/images/pidgen/sketches-wireframes.png",
+                                "alt": "Notebook sketches of the PIDgen HMI. One page shows a configure screen with proportional, integral, and derivative gain fields, droop time, and header icons for help, accessibility modes, and logout. A second sketch refines the same screen with a governor and exciter sidebar. A third explores horizontal tabs for configure and online or offline modes."
+                            },
+                            {
+                                "src": "/images/pidgen/sketches-nav-alternatives.png",
+                                "alt": "Notebook sketches comparing navigation patterns for PIDgen. The options include a flyout sidebar for home, converter, governor, protection and power, and exciter; a header picker to choose the active page with config and help icons; and tabs with a note that only one page can be tuned at a time."
+                            },
+                            {
+                                "src": "/images/pidgen/figma-canvas-overview.png",
+                                "alt": "Figma canvas for PIDgen UI. Frames include login, home and Bode dashboards, configuration, governor and exciter online and offline screens, a Bode plot page, and modal dialogs for help, settings, and logout."
+                            }
+                        ],
+                        "subsections": [
+                            {
+                                "title": "Research and personas",
+                                "body": "I read L & S materials, interviewed electrical engineers in virtual focus groups, and defined four user groups with distinct access needs. Those conversations became personas and a user journey map I shared with the team so hardware, ML, and UI work stayed aligned."
+                            },
+                            {
+                                "title": "Flows and prototyping",
+                                "body": "I sketched configure screens with PID gain fields, help and accessibility controls, and governor versus exciter navigation in my notebook. I compared flyout, picker, and tab navigation before moving login, tuning, configuration, and help into Figma. I mapped HMI navigation and the physical tuning sequence, added Bode plots on the tuning pages after team review, and split hyperparameters into control parameters and turbine parameters when sponsors asked for clearer organization."
+                            },
+                            {
+                                "title": "Safety, access, and standards",
+                                "body": "I designed login tiers so qualification level controls what someone can do. Admin users can transfer tuned values automatically; engineering users can review guesses but must approve manual entry. I applied L & S HMI guidelines for contrast, button behavior, and minimal clutter, and avoided red and green as sole button colors so status stayed readable for color-blind users."
+                            },
+                            {
+                                "title": "Sponsor validation",
+                                "body": "I presented medium-fidelity prototypes in weekly sponsor sessions. Terry described the UI as intuitive, clear, and easy to navigate. I tracked requested changes in the system requirements document. For the Fall milestone we shared the capstone poster and prototypes with L & S stakeholders and MSOE faculty, and explained the project informally to people visiting the Milwaukee senior design showcase."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "final-product",
+                        "label": "Final product",
+                        "title": "HMI on the Jetson, ML behind the scenes",
+                        "images": [
+                            {
+                                "src": "/images/pidgen-1.png",
+                                "alt": "PIDgen poster title and problem statement. Tuning PID controllers for hydro turbine-generator governors and excitation systems can take an experienced engineer up to three days."
+                            },
+                            {
+                                "src": "/images/pidgen-2.png",
+                                "alt": "PIDgen poster system overview. It shows the orchestration service, machine learning service, IO service, and HMI services that connect the Next.js server, reinforcement learning agent, Simulink, and the web interface."
+                            },
+                            {
+                                "src": "/images/pidgen-3.png",
+                                "alt": "PIDgen poster hardware prototype with an Nvidia Jetson Orin Nano and EVAL-AD4111SDZ ADC, plus CTQ targets and project conclusion."
+                            }
+                        ],
+                        "paragraphs": [
+                            "PIDgen runs as four services: a Next.js orchestration layer, a reinforcement learning agent that proposes P, I, and D values, an IO service tied to MATLAB and Simulink, and a web HMI for visualization, configuration, tuning workflows, and audit trails.",
+                            "The HMI displays real-time test data, guides engineers through offline and online governor and exciter tuning sequences, and uses role-based access with a secure approval path before new parameters reach the plant. Hardware centers on a Jetson Orin Nano with analog IO that can speak industrial protocols such as Modbus."
+                        ]
+                    },
+                    {
+                        "id": "impact",
+                        "label": "Impact",
+                        "title": "What changes for L & S engineers",
+                        "paragraphs": [
+                            "The team's goal is to replace a manual tuning process that can tie up an experienced engineer for days with an autonomous agent that recommends optimized parameters and a web tool that standardizes tuning against IEEE expectations.",
+                            "For commissioning engineers at L & S Electric, that means faster turnaround on governor and excitation work, less subjective guesswork, clearer approval before parameters go live, better visibility into tests and history, and an interface sponsors already trust. Full field trials with external engineers continue in the second semester."
+                        ]
+                    }
+                ]
             }
         },
         {
@@ -1114,8 +1264,8 @@
             "presentation": "",
             "awards": 1,
             "impact": {
-                "value": "47%",
-                "description": "of Discovery World's customers. The work improves accessibility for them."
+                "value": null,
+                "description": "A visitor can ask about an exhibit on their phone, hear the answer, and read it at a level matched to their age in English, Spanish, or French. Pairing over Bluetooth means they do not line the phone up with a QR code or an NFC tag."
             },
             "case_study": {
                 "context": "Discovery World is Milwaukee's science and technology center. Exhibit text was in English only. Paragraphs were often very long and placed high. Kids have short attention spans, and kids of different ages have different reading comprehension. Milwaukee is a diverse city, and tourists who come from other places may stop by.",
