@@ -238,11 +238,11 @@
             "awards": 0,
             "impact": {
                 "value": "3/10 to 8/10",
-                "description": "ease of configuration and usability, from user report. The previous software was 3/10. The new software was 8/10."
+                "description": "ease of configuration and usability. I surveyed 10 users of the old tool, and the same 10 people rated both tools. They gave the previous software 3/10 and the new software 8/10. Each score is the average of their responses."
             },
             "case_study": {
-                "context": "L & S Electric needed a modern desktop app for configuring and controlling its AES-110 and AES-1100 hydro power excitation systems. The users are electrical engineers and field technicians working live with power generation equipment, where a misread value or a mis-click has real consequences. The app combines real-time metering, a multi-channel oscilloscope, COMTRADE fault-file analysis, synchroscope and capability-curve displays, and automated control sequences. It is 110 pages. The app was meant to replace one legacy tool. It also ended up replacing the old scope and COMTRADE, which had been separate tools.",
-                "my_role": "Lead UX designer, researcher, and writer.",
+                "context": "L & S Electric needed a modern desktop app for configuring and controlling its AES-110 and AES-1100 hydro power excitation systems. The users are electrical engineers and field technicians working live with power generation equipment, where a misread value or a mis-click has real consequences. The app combines real-time metering, a multi-channel oscilloscope, COMTRADE fault-file analysis, synchroscope and capability-curve displays, and automated control sequences. It is 110 pages. The app was meant to replace one legacy tool. That tool hadn't been updated in about 20 years. It was hard to read, poorly organized, difficult to navigate, and glitchy, which made a strong case for building a brand new application. It also ended up replacing the old scope and COMTRADE, which had been separate tools.",
+                "my_role": "Lead UX designer, researcher, and writer. I was the lead UX designer and researcher on the whole project, from start to finish, over about three years. It was my first big industry project, a lot like an internship.",
                 "action": [
                     {
                         "action_title": "Stakeholder research",
@@ -250,7 +250,7 @@
                     },
                     {
                         "action_title": "Information architecture",
-                        "action_description": "I organized 110 screens into task-based modes (configuration, monitoring, control, and fault analysis) so engineers could move between them without losing context. User research and A/B testing shaped the navigation."
+                        "action_description": "I organized 110 screens into task-based modes (configuration, monitoring, control, and fault analysis) so engineers could move between them without losing context. User research and A/B testing shaped the navigation. I ran A/B tests on the configuration screens. I reorganized the information on each one using common design psychology principles, then showed users each version to see which layout fit their workflow better."
                     },
                     {
                         "action_title": "Interaction design for high-stakes control",
@@ -269,7 +269,7 @@
                         "action_description": "I reviewed builds with the engineers each iteration and refined the layouts based on what they looked for first. I conducted usability walkthroughs every sprint or two. I saw the tool during quality assurance testing and high voltage product testing with the AES-110 exciters."
                     }
                 ],
-                "result": "The app is one tool for configuring, monitoring, and analyzing excitation systems. Engineers can analyze historical fault events in the same oscilloscope interface they use live. The patterns are consistent across 110 pages. Users reported 3/10 for ease of configuration and usability on the previous software, and 8/10 on the new software.",
+                "result": "The app is one tool for configuring, monitoring, and analyzing excitation systems. Engineers can analyze historical fault events in the same oscilloscope interface they use live. The patterns are consistent across 110 pages. Users reported 3/10 for ease of configuration and usability on the previous software, and 8/10 on the new software. Configuration was roughly 50% faster with the new tool.",
                 "summary": "I designed a desktop app for L & S Electric so electrical engineers and field technicians can configure and control AES-110 and AES-1100 hydro power excitation systems. They work live with power generation equipment, where a misread value or a mis-click has real consequences. The app is one place to configure, monitor, and analyze those systems. Engineers can open a historical fault in the same oscilloscope they use on a live unit. Users reported the previous software was hard to configure and use, and the new software was much easier."
             },
             "story": {
@@ -313,8 +313,9 @@
                         ],
                         "paragraphs": [
                             "L & S Electric needed a modern desktop app for configuring and controlling its AES-110 and AES-1100 hydro power excitation systems.",
+                            "I was the lead UX designer and researcher on the whole project, from start to finish, over about three years. It was my first big industry project, a lot like an internship.",
                             "The app combines real-time metering, a multi-channel oscilloscope, COMTRADE fault-file analysis, synchroscope and capability-curve displays, and automated control sequences. It is 110 pages.",
-                            "The app was meant to replace one legacy tool. It also ended up replacing the old scope and COMTRADE, which had been separate tools."
+                            "The app was meant to replace one legacy tool. That tool hadn't been updated in about 20 years. It was hard to read, poorly organized, difficult to navigate, and glitchy, which made a strong case for building a brand new application. It also ended up replacing the old scope and COMTRADE, which had been separate tools. L & S Electric's confidentiality rules keep me from sharing the original tool or internal documents like the HMI standards guide, so every screenshot here is from the new app."
                         ]
                     },
                     {
@@ -336,7 +337,7 @@
                             },
                             {
                                 "title": "Information architecture",
-                                "body": "I organized 110 screens into task-based modes (configuration, monitoring, control, and fault analysis) so engineers could move between them without losing context. User research and A/B testing shaped the navigation."
+                                "body": "I organized 110 screens into task-based modes (configuration, monitoring, control, and fault analysis) so engineers could move between them without losing context. User research and A/B testing shaped the navigation. I ran A/B tests on the configuration screens. I reorganized the information on each one using common design psychology principles, then showed users each version to see which layout fit their workflow better."
                             },
                             {
                                 "title": "Interaction design for high-stakes control",
@@ -404,18 +405,30 @@
                         "label": "Impact",
                         "title": "Easier to configure and use",
                         "paragraphs": [
-                            "Engineers and field technicians reported the previous software at 3/10 for ease of configuration and usability. They reported the new software at 8/10.",
+                            "Engineers and field technicians reported the previous software at 3/10 for ease of configuration and usability. They reported the new software at 8/10. Configuration was roughly 50% faster with the new tool.",
                             "They configure, monitor, and analyze the excitation system in one app. They can open a historical fault file in the same oscilloscope they use on a live unit."
                         ],
                         "stats": [
                             {
                                 "value": "3/10 to 8/10",
-                                "label": "ease of configuration and usability, from user report. The previous software was 3/10. The new software was 8/10."
+                                "label": "ease of configuration and usability. I surveyed 10 users of the old tool, and the same 10 people rated both tools. They gave the previous software 3/10 and the new software 8/10. Each score is the average of their responses."
                             }
+                        ]
+                    },
+                    {
+                        "id": "reflections",
+                        "label": "Reflections",
+                        "title": "What I learned",
+                        "paragraphs": [
+                            "This was my first chance to run real user interviews.",
+                            "I learned how to work with a small engineering team in Agile.",
+                            "I learned that building software for internal use can be different from building a product for customers.",
+                            "I learned how important it is to be on the exact same page as the engineers. Communication is critical on a project like this."
                         ]
                     }
                 ]
-            }
+            },
+            "source_notes": "Not shown on the site. Gabrielle doesn't have many project documents because she wasn't the sole owner of them. What she has are the app screenshots. She followed an HMI guide set by L & S Electric's standards, but it's an internal sheet she can't share publicly. Industry projects often can't be fully shared for confidentiality reasons, so build the case study from what's available."
         },
         {
             "title": "Snap Inc.",
@@ -694,7 +707,8 @@
                     "alt": "Poppy Bakery homepage. A bun sits on a plate at left. At right, the address is 2021 E. Ivanhoe Place, Milwaukee, WI, with the phone number (414) 249-3844, the note currently not accepting phone orders, and a Learn More button. Empty cream space sits between the photos."
                 }
             ],
-            "presentation": "",
+            "presentation": "/pdfs/poppy-bakery.pdf",
+            "presentationLabel": "Read the full SEO audit our team wrote",
             "awards": 0,
             "impact": {
                 "value": null,
@@ -766,6 +780,7 @@
                         ],
                         "paragraphs": [
                             "Poppy Bakery is a small-batch bakery at 2021 E. Ivanhoe Place on Milwaukee's East Side. Chef and owner Amy opened the shop in 2025 after a 2023 pop-up at farmers' markets. The bakery uses local produce, flour, and dairy, sells seasonal pastries in small batches, and closes when the day's goods sell out.",
+                            "This was a class project, so I never worked with Amy directly. All of our contact with the bakery went through the course.",
                             "People use the site to find the address, hours, menu, and catering. The homepage meta description is the sentence quoted above. Ingredients is misspelled.",
                             "We compared Blooming Lotus Bakery, a gluten-free shop down the street, and Peter Sciortino Bakery, which ships and sells in grocery stores. Blooming Lotus scored 72 for performance. Peter Sciortino scored 61. Both had more than 1,000 backlinks. Poppy had 186."
                         ]
@@ -847,6 +862,10 @@
                             {
                                 "title": "Social profiles and backlinks",
                                 "body": "Instagram had 137 posts and 6,430 followers, and it is the social profile linked from the site. Facebook had 783 followers. Yelp listed 4.7 stars, 23 reviews, and 103 photos. We had to search to find Facebook and Yelp. Semrush counted 119 referring domains, up 8%, and 186 backlinks, up 16%. Organic traffic was about 1.7K. Blooming Lotus had 1,019 backlinks and 4.6K Facebook followers. Peter Sciortino had 1,144 backlinks and 8.1K Facebook followers. We recommended links from Milwaukee food blogs, neighborhood publications, tourism pages, and event listings, plus Facebook and Yelp links on the site."
+                            },
+                            {
+                                "title": "How I organized the recommendations",
+                                "body": "Our report put the fixes in order with a recommended timeline. Week 1 covered the missing meta descriptions, the homepage typo, H1 tags, the /home-2 URL for the hours page, and links to Poppy's social profiles. Weeks 2\u20133 added local keywords to the page copy. Weeks 3\u20134 added a homepage link to the menu and a clearer catering path. Month 2 was image compression, and Months 2\u20133 were local backlinks and more consistent Facebook posts. I also made sure every recommendation fit clearly into one of three sections: on-page SEO, off-page SEO, and technical SEO, which included Core Web Vitals."
                             }
                         ]
                     },
@@ -890,7 +909,7 @@
                         "label": "Impact",
                         "title": "What a visitor still runs into",
                         "paragraphs": [
-                            "We did not change the live site. Until Poppy makes the edits, a person can still land from search on a page with no meta description, read a homepage heading that does not name the bakery, fail to find the menu from the homepage, or wait 15.5 to 18.5 seconds on a phone for the largest content to paint.",
+                            "We did not change the live site, and Poppy hasn't made any of the recommended edits. Until Poppy makes the edits, a person can still land from search on a page with no meta description, read a homepage heading that does not name the bakery, fail to find the menu from the homepage, or wait 15.5 to 18.5 seconds on a phone for the largest content to paint.",
                             "The order of work is the five missing meta descriptions, the homepage typo, one H1 per page, the /home-2 URL, the local keywords in the copy, a homepage link to the menu, smaller images, and local backlinks so Poppy can appear in search next to bakeries that already have more than 1,000 backlinks."
                         ],
                         "stats": [
@@ -907,9 +926,25 @@
                                 "label": "backlinks. Blooming Lotus had 1,019. Peter Sciortino had 1,144."
                             }
                         ]
+                    },
+                    {
+                        "id": "reflections",
+                        "label": "Reflections",
+                        "title": "What I learned",
+                        "paragraphs": [
+                            "I learned how to judge a website's usability against the business's own goals.",
+                            "I learned on-page SEO, especially keyword analysis.",
+                            "I learned how to analyze a site's content.",
+                            "I became fluent in Screaming Frog for on-page SEO audits.",
+                            "For Core Web Vitals, I learned to use more than one tool instead of relying only on Google Lighthouse, because each tool can give very different numbers.",
+                            "I learned more about how search engines crawl and index a site.",
+                            "I learned off-page SEO, including backlinks, how to find broken links, and what broken links can mean for a business.",
+                            "I used a lot of tools that were new to me on this project, and learning them was useful in itself."
+                        ]
                     }
                 ]
-            }
+            },
+            "source_notes": "TO CONFIRM: Poppy performance score. The original paper says 45 in the Key Competitors text and 79 in the competitor comparison table. The page currently shows desktop scores of 79 (Lighthouse) and 34 (PageSpeed Insights); 45 is not on the page. Gabrielle does not remember which figure is accurate, so confirm before final copy."
         },
         {
             "title": "Danceworks MKE",
@@ -989,7 +1024,7 @@
                         "quote": "Founded in 1992, the mission of Danceworks, Inc., a 501(c)(3) nonprofit, is to enhance joy, health and creativity by engaging the community through dance.",
                         "paragraphs": [
                             "Danceworks describes its vision as a source for arts education and community collaborations, and its purpose as inspiring lifelong interest and participation in the arts.",
-                            "I audited the site in February 2026. I checked crawl, index, links, metadata, speed, mobile use, and security. I did not change the live site."
+                            "This was a class project, and I didn't do it as client work for Danceworks. I audited the site in February 2026. I checked crawl, index, links, metadata, speed, mobile use, and security. I did not change the live site."
                         ]
                     },
                     {
@@ -1012,11 +1047,19 @@
                             },
                             {
                                 "title": "Links, metadata, and keywords",
-                                "body": "Ahrefs found 0 broken links on danceworksmke.org and 77 broken links from other sites. The fix I recommended was a 301 redirect for each broken inbound URL, through a WordPress redirect plugin or the server, followed by a recrawl in Ahrefs or Screaming Frog. Screaming Frog also found 6 internal 404s and 25 responses in the 4XX range. Two meta descriptions were missing. Titles and meta descriptions were not duplicated. Twenty-four keywords were configured, and none of them appeared in the page content. I recommended adding those terms to the pages and crawling again."
+                                "body": "Ahrefs found 0 broken links on danceworksmke.org and 77 broken links from other sites. The fix I recommended was a 301 redirect for each broken inbound URL, through a WordPress redirect plugin or the server, followed by a recrawl in Ahrefs or Screaming Frog. Screaming Frog also found 6 internal 404s and 25 responses in the 4XX range. Two meta descriptions were missing. Titles and meta descriptions were not duplicated. Screaming Frog showed 24 configured keywords, and none of them appeared in the page content. I recommended adding those terms to the pages and crawling again."
                             },
                             {
                                 "title": "Speed, mobile use, and security",
                                 "body": "Cumulative layout shift was 0. Mobile accessibility scored between 91 and 100 in PageSpeed Insights and Lighthouse. On my phone, the type was readable and the navigation was clear. Lighthouse still flagged links that were identified by color alone, so I recommended underlines. A few sponsor logo links had no accessible name. I treated those as logos and would not count them against the score. With a warm cache, DOMContentLoaded was 245ms. With the cache disabled, it was 735ms. Lighthouse estimated about 300ms of savings from deferring render-blocking files, including the Vimeo player and first-party CSS and jQuery. SEOptimer showed SSL enabled, HTTP redirected to HTTPS, and an A+ for on-page SEO. Screaming Frog reported heading tags in about 24 places. In the page source, the hierarchy was mostly divs. The code change I recommended was removing unused CSS and JavaScript."
+                            },
+                            {
+                                "title": "How I ordered the recommendations",
+                                "body": "The improvements in my presentation weren't in a strict priority order. I set them up like a funnel. I started with the biggest issue, overall performance, then narrowed in on keywords, the errors I found, the broken links, and finally code organization. The changes went from broad to specific, and the ones at the end could be acted on quickly."
+                            },
+                            {
+                                "title": "Designing the presentation",
+                                "body": "I paid close attention to the branding of the presentation itself. I believe a presentation should match the company's vision and branding, and this project showed me how much I enjoy doing that."
                             }
                         ]
                     },
@@ -1040,8 +1083,7 @@
                         "label": "Impact",
                         "title": "What a visitor still runs into",
                         "paragraphs": [
-                            "I did not change the live site. Until Danceworks makes the changes, a person can still follow a broken link from another site, land on a page that never uses the 24 configured keywords, or wait on a page that failed Core Web Vitals.",
-                            "The order of work is 301 redirects for the 77 inbound broken links, the 24 keywords placed in the page content, repairs for the 6 internal 404s and the other 4XX responses, and less render-blocking CSS and JavaScript so the Core Web Vitals scores can pass."
+                            "This was a class project. When it was done, I sent the finished presentation to Danceworks as a courtesy, to let them know I had audited their site. They hadn't asked for the feedback, and there was no back-and-forth after that. I did not change the live site, and Danceworks didn't act on any of the recommendations. Until Danceworks makes the changes, a person can still follow a broken link from another site, land on a page that never uses the 24 configured keywords, or wait on a page that failed Core Web Vitals."
                         ],
                         "stats": [
                             {
@@ -1054,12 +1096,26 @@
                             },
                             {
                                 "value": "24",
-                                "label": "configured keywords that did not appear in the page content."
+                                "label": "configured keywords, according to Screaming Frog, that did not appear in the page content."
                             }
+                        ]
+                    },
+                    {
+                        "id": "reflections",
+                        "label": "Reflections",
+                        "title": "What I learned",
+                        "paragraphs": [
+                            "This was my first SEO audit, and I did it as a class project.",
+                            "The final deliverable was a presentation, which made it easier to match Danceworks MKE's branding.",
+                            "Accessibility on mobile and on desktop can be completely different, even on the same website.",
+                            "Keeping the code organized and making sure there are no broken links are both important.",
+                            "I also learned to check that the code is efficient and the website is accessible.",
+                            "One of my best takeaways was presenting the findings. I turned the audit into a final deliverable that a company or department could easily read and act on."
                         ]
                     }
                 ]
-            }
+            },
+            "source_notes": "TO VERIFY: the 24 configured keywords figure comes from Screaming Frog. Screaming Frog also reported heading tags in about 24 places, so confirm the keyword count against the audit before final copy."
         },
         {
             "title": "PIDGen",
@@ -1239,10 +1295,29 @@
                     {
                         "id": "impact",
                         "label": "Impact",
-                        "title": "What changes for L & S engineers",
+                        "title": "Handing PIDgen off to L & S",
                         "paragraphs": [
-                            "The team's goal is to replace a manual tuning process that can tie up an experienced engineer for days with an autonomous agent that recommends optimized parameters and a web tool that standardizes tuning against IEEE expectations.",
-                            "For commissioning engineers at L & S Electric, that means faster turnaround on governor and excitation work, less subjective guesswork, clearer approval before parameters go live, better visibility into tests and history, and an interface sponsors already trust. Full field trials with external engineers continue in the second semester."
+                            "At the end of the project, we handed PIDgen off to L & S Electric. As far as I know, we delivered a fully functional product. L & S said they planned to implement it. I'm not sure what they've done with it since the handoff, or whether it's in use yet."
+                        ]
+                    },
+                    {
+                        "id": "reflections",
+                        "label": "Reflections",
+                        "title": "What I learned",
+                        "paragraphs": [
+                            "I learned how to organize a team and stay on track over a long project.",
+                            "PIDgen was a 32-week senior design project that ran through my entire senior year.",
+                            "I worked with people in other fields, including computer engineers, software engineers, and computer scientists. My advisor was a computer engineer too.",
+                            "I did compliance testing against L & S Electric's HMI guidelines.",
+                            "I was the only UX person on the team, so I did the research and designed the full front end on my own.",
+                            "I had many meetings with sponsors and potential users of the product.",
+                            "I learned how to defend my design decisions. I had a reason for every choice I made.",
+                            "I kept the screens uncluttered because engineers need to find information quickly to tune efficiently and safely.",
+                            "Safety and accessibility were important considerations throughout.",
+                            "I thought a lot about security, especially who should have access to which parts of a tool that may be used to tune government and industry equipment.",
+                            "I learned how different disciplines work together to build a whole product. That will help as I start working in the industry, because UX designers talk with engineers regularly and often with other departments too.",
+                            "The project took at least 10 hours a week, which showed me what working on one project in a job might look like.",
+                            "I designed the whole front end myself, and I'm really proud of how it turned out. I think it's an accessible, easy-to-use product for the engineers and field testers. Seeing how much it could change tuning for them made me proud of the work."
                         ]
                     }
                 ]
