@@ -505,40 +505,40 @@
             "awards": 0,
             "impact": {
                 "value": null,
-                "description": "A semester of strategy tools, one question: who are Snap's AR glasses actually for?"
+                "description": "We spent a semester working out who Snap's AR glasses were actually for."
             },
             "case_study": {
-                "context": "Specs are Snap's augmented reality glasses. You could only get them through Snap's developer program on a subscription, and the pitch was simply \"BUILD THE FUTURE, TODAY.\" Nobody could say exactly who the glasses were for. Our semester-long UX Strategy capstone asked us to work out the strategy Snap was missing.",
+                "context": "Specs are Snap's augmented reality glasses. The only way to get a pair was through Snap's developer program, on a subscription. The pitch was just \"BUILD THE FUTURE, TODAY.\" Nobody could say who the glasses were really for. Our semester-long UX Strategy capstone asked us to figure out the strategy Snap was missing.",
                 "my_role": "UX strategist.",
                 "action": [
                     {
                         "action_title": "Jobs to be done: what are people hiring AR glasses to do?",
-                        "action_description": "I framed the core job as \"augment the tasks I already do with a digital layer,\" then wrote the outcome statements beneath it. When we scored them, four outcomes stood out as very important to people but poorly served today. That told us the problem wasn't the hardware. It was that Snap hadn't named clear uses or removed the barriers to trying them. What I learned: framing around the job, not the product, keeps strategy grounded in what users need."
+                        "action_description": "I framed the core job as \"augment the tasks I already do with a digital layer,\" then wrote outcome statements under it. When we scored them, four outcomes stood out. People rated them very important, and today's products served them poorly. So the hardware was only part of the story. Snap hadn't named clear uses or cleared the barriers to trying them. Starting from the job kept every later step tied to what people need."
                     },
                     {
                         "action_title": "Business model canvas: how could Specs make money?",
-                        "action_description": "I built the canvas for Specs. Two things stood out. Specs depend on partners who extend what the software can do, and Snap's existing strength is its Gen Z and Millennial audience. Any use case we picked had to work with partnerships, not just consumers. What I learned: a product's success depends as much on its partners as on its users."
+                        "action_description": "I built the business model canvas for Specs, and two things stood out. Specs depend on partners who extend what the software can do. And Snap's existing strength is its Gen Z and Millennial audience. Whatever use case we picked had to work for partners as well as consumers. It taught me that partners can matter as much as users."
                     },
                     {
                         "action_title": "Competitor analysis: where does Specs fit?",
-                        "action_description": "We compared XREAL 1 Pro, Meta's glasses, HoloLens, and Rokid Max. Meta owns the social space, and XREAL is focused on gaming and media but held back by its tether. HoloLens had real traction in design and modeling but stalled when updates stopped. Across all of them, the biggest frustration was the limits of the tech itself. What I learned: competitors' gaps can point to opportunities just as clearly as their strengths."
+                        "action_description": "We compared XREAL 1 Pro, Meta's glasses, HoloLens, and Rokid Max. Meta owns the social space. XREAL focuses on gaming and media, but its tether holds it back. HoloLens had real traction in design and modeling, then stalled when updates stopped. Across all four, people's biggest frustration was the limits of the tech itself. Those gaps told us as much about where Specs could fit as the competitors' strengths did."
                     },
                     {
                         "action_title": "Scenario planning: is the market ready?",
-                        "action_description": "I mapped each product by tech capability against user expectations. Specs landed in \"MVP Haven,\" where both are low. It wasn't ready for all-day workforce use, but it was well suited to short, focused tasks. What I learned: being honest about a product's limits is what led us to the right market."
+                        "action_description": "I mapped each product by tech capability against user expectations. Specs landed in \"MVP Haven,\" where both are low. It couldn't handle all-day work use yet. It did suit short, focused tasks. Being honest about those limits is what pointed us to the right market."
                     },
                     {
                         "action_title": "Strategic planning: narrowing the field",
-                        "action_description": "With the job map, business model, competitor landscape, and scenario plot in hand, we weighed four possible markets. Personal use: ruled out, because it's oversaturated and dominated by Meta. Company-wide rollout: ruled out, because Specs for everyone means Specs for no one, and no business will buy a pair per employee. Education: ruled out, because research suggests AR hurts learning over the long term. Manufacturing: recommended, as a viable, underserved market."
+                        "action_description": "With the job map, business model, competitor landscape, and scenario plot in hand, we weighed four possible markets. Personal use was out. It's oversaturated, and Meta dominates it. A company-wide rollout was out too. Specs for everyone means Specs for no one, and no business will buy a pair for every employee. Education was out because research suggests AR hurts learning over the long term. That left manufacturing, a viable and underserved market, as our recommendation."
                     }
                 ],
-                "result": "Manufacturing is a viable, underserved market that competitors have worked in before, and one Snap hasn't tapped. Factory and field workers need their hands free. Specs could show assembly steps right on top of the work, let a CAD designer see how a part fits into a larger machine, or display a 3D model at full scale so someone can measure it by hand. These tasks are short, so battery limits won't put customers off. Manufacturing fits the business partnerships Snap is already focused on forming, and it doesn't require mass purchasing. We also weighed the counterarguments. It doesn't align with Snap's other products. It doesn't match the software being designed for Specs today. And other companies' attempts at manufacturing have failed. We gave Snap one clear market to build toward. The implications for Snap: audience shifts, as Specs moves beyond Gen Z and Millennial consumers to business customers; meeting the demands of industry, so the product holds up to real factory and field use; new partnerships with the companies that make things; steering the industry, shaping how AR gets used at work before competitors do; and a larger monetary gain than individual subscriptions alone. To track whether it's working, we named these measures: sales, conversion after trials, reviews, return rates, subscribers, and new partnerships. More than anything, the capstone showed me how these strategy tools build on each other, each one narrowing the path until the answer was clear.",
-                "summary": "In a semester-long UX Strategy capstone, my team took on Snap's Specs, AR glasses with exciting tech and no clear purpose. Using jobs to be done, a business model canvas, competitor analysis, scenario planning, and strategic planning, we narrowed four possible markets down to one: manufacturing, an underserved market where workers need hands-free tools."
+                "result": "Competitors have worked in manufacturing before. Snap hasn't, and the market is still underserved. Factory and field workers need their hands free. Specs could lay assembly steps right over the work. A CAD designer could see how a part fits into a larger machine. Someone could pull up a 3D model at full scale and measure it by hand. These tasks are short, so battery limits won't put customers off. Manufacturing also fits the business partnerships Snap is already working to form, and it doesn't depend on mass purchases. We weighed the counterarguments too. Manufacturing doesn't line up with Snap's other products. It doesn't match the software being built for Specs today. And other companies have tried manufacturing and failed. We gave Snap one clear market to build toward, and we laid out what that could mean. Specs would reach beyond Gen Z and Millennial consumers to business customers. The product would have to hold up to real factory and field use. Snap would gain new partnerships with the companies that make things. It could help shape how AR gets used at work before competitors do. And it could earn more than individual subscriptions bring in alone. To see whether it was working, we named six measures: sales, conversion after trials, reviews, return rates, subscribers, and new partnerships. The biggest thing I took from the capstone was how these strategy tools build on each other. Each one narrowed the path until the answer was clear.",
+                "summary": "For a semester-long UX Strategy capstone, my team and I took on Specs, Snap's AR glasses. The tech was exciting, but nobody had said what the glasses were for. We used jobs to be done, a business model canvas, competitor analysis, scenario planning, and strategic planning to narrow four possible markets down to one. We recommended manufacturing, an underserved market where workers need their hands free."
             },
             "story": {
                 "eyebrow": "Product strategy",
                 "tldr": [
-                    "In a semester-long UX Strategy capstone, my team took on Snap's Specs, AR glasses with exciting tech and no clear purpose. Using jobs to be done, a business model canvas, competitor analysis, scenario planning, and strategic planning, we narrowed four possible markets down to one: manufacturing, an underserved market where workers need hands-free tools.",
+                    "For a semester-long UX Strategy capstone, my team and I took on Specs, Snap's AR glasses. The tech was exciting, but nobody had said what the glasses were for. We used jobs to be done, a business model canvas, competitor analysis, scenario planning, and strategic planning to narrow four possible markets down to one. We recommended manufacturing, an underserved market where workers need their hands free.",
                     "Toolkit: jobs to be done, business model canvas, competitor analysis, scenario planning, and strategic planning."
                 ],
                 "facts": [
@@ -552,7 +552,7 @@
                     },
                     {
                         "label": "Deliverable",
-                        "value": "A product strategy recommendation for Specs, as a semester-long UX Strategy capstone."
+                        "value": "A product strategy recommendation for Specs, for a semester-long UX Strategy capstone."
                     },
                     {
                         "label": "Recommendation",
@@ -563,9 +563,9 @@
                     {
                         "id": "background",
                         "label": "Background",
-                        "title": "AR glasses that hadn't found their purpose",
+                        "title": "AR glasses without a clear use",
                         "paragraphs": [
-                            "Specs are Snap's augmented reality glasses. You could only get them through Snap's developer program on a subscription, and the pitch was simply \"BUILD THE FUTURE, TODAY.\" Nobody could say exactly who the glasses were for. Our semester-long UX Strategy capstone asked us to work out the strategy Snap was missing."
+                            "Specs are Snap's augmented reality glasses. The only way to get a pair was through Snap's developer program, on a subscription. The pitch was just \"BUILD THE FUTURE, TODAY.\" Nobody could say who the glasses were really for. Our semester-long UX Strategy capstone asked us to figure out the strategy Snap was missing."
                         ],
                         "images": [
                             {
@@ -579,7 +579,7 @@
                         "label": "Problem",
                         "title": "Which use case should Snap prioritize?",
                         "paragraphs": [
-                            "A product with no clear job is hard to sell and hard to build for. Snap needed one use case to rally around, so it could aim at a real market and so a potential buyer could understand why they'd want a pair."
+                            "It's hard to sell a product, or build for it, when nobody knows what it's for. Snap needed one use case to rally around. That would let it aim at a real market and give buyers a reason to want a pair."
                         ],
                         "images": [
                             {
@@ -595,23 +595,23 @@
                         "subsections": [
                             {
                                 "title": "Jobs to be done: what are people hiring AR glasses to do?",
-                                "body": "I framed the core job as \"augment the tasks I already do with a digital layer,\" then wrote the outcome statements beneath it. When we scored them, four outcomes stood out as very important to people but poorly served today. That told us the problem wasn't the hardware. It was that Snap hadn't named clear uses or removed the barriers to trying them. What I learned: framing around the job, not the product, keeps strategy grounded in what users need."
+                                "body": "I framed the core job as \"augment the tasks I already do with a digital layer,\" then wrote outcome statements under it. When we scored them, four outcomes stood out. People rated them very important, and today's products served them poorly. So the hardware was only part of the story. Snap hadn't named clear uses or cleared the barriers to trying them. Starting from the job kept every later step tied to what people need."
                             },
                             {
                                 "title": "Business model canvas: how could Specs make money?",
-                                "body": "I built the canvas for Specs. Two things stood out. Specs depend on partners who extend what the software can do, and Snap's existing strength is its Gen Z and Millennial audience. Any use case we picked had to work with partnerships, not just consumers. What I learned: a product's success depends as much on its partners as on its users."
+                                "body": "I built the business model canvas for Specs, and two things stood out. Specs depend on partners who extend what the software can do. And Snap's existing strength is its Gen Z and Millennial audience. Whatever use case we picked had to work for partners as well as consumers. It taught me that partners can matter as much as users."
                             },
                             {
                                 "title": "Competitor analysis: where does Specs fit?",
-                                "body": "We compared XREAL 1 Pro, Meta's glasses, HoloLens, and Rokid Max. Meta owns the social space, and XREAL is focused on gaming and media but held back by its tether. HoloLens had real traction in design and modeling but stalled when updates stopped. Across all of them, the biggest frustration was the limits of the tech itself. What I learned: competitors' gaps can point to opportunities just as clearly as their strengths."
+                                "body": "We compared XREAL 1 Pro, Meta's glasses, HoloLens, and Rokid Max. Meta owns the social space. XREAL focuses on gaming and media, but its tether holds it back. HoloLens had real traction in design and modeling, then stalled when updates stopped. Across all four, people's biggest frustration was the limits of the tech itself. Those gaps told us as much about where Specs could fit as the competitors' strengths did."
                             },
                             {
                                 "title": "Scenario planning: is the market ready?",
-                                "body": "I mapped each product by tech capability against user expectations. Specs landed in \"MVP Haven,\" where both are low. It wasn't ready for all-day workforce use, but it was well suited to short, focused tasks. What I learned: being honest about a product's limits is what led us to the right market."
+                                "body": "I mapped each product by tech capability against user expectations. Specs landed in \"MVP Haven,\" where both are low. It couldn't handle all-day work use yet. It did suit short, focused tasks. Being honest about those limits is what pointed us to the right market."
                             },
                             {
                                 "title": "Strategic planning: narrowing the field",
-                                "body": "With the job map, business model, competitor landscape, and scenario plot in hand, we weighed four possible markets. Personal use: ruled out, because it's oversaturated and dominated by Meta. Company-wide rollout: ruled out, because Specs for everyone means Specs for no one, and no business will buy a pair per employee. Education: ruled out, because research suggests AR hurts learning over the long term. Manufacturing: recommended, as a viable, underserved market."
+                                "body": "With the job map, business model, competitor landscape, and scenario plot in hand, we weighed four possible markets. Personal use was out. It's oversaturated, and Meta dominates it. A company-wide rollout was out too. Specs for everyone means Specs for no one, and no business will buy a pair for every employee. Education was out because research suggests AR hurts learning over the long term. That left manufacturing, a viable and underserved market, as our recommendation."
                             }
                         ],
                         "images": [
@@ -646,9 +646,9 @@
                         "label": "Recommendation",
                         "title": "Manufacturing",
                         "paragraphs": [
-                            "Manufacturing is a viable, underserved market that competitors have worked in before, and one Snap hasn't tapped. Factory and field workers need their hands free. Specs could show assembly steps right on top of the work, let a CAD designer see how a part fits into a larger machine, or display a 3D model at full scale so someone can measure it by hand.",
-                            "These tasks are short, so battery limits won't put customers off. Manufacturing fits the business partnerships Snap is already focused on forming, and it doesn't require mass purchasing.",
-                            "We also weighed the counterarguments. It doesn't align with Snap's other products. It doesn't match the software being designed for Specs today. And other companies' attempts at manufacturing have failed."
+                            "Competitors have worked in manufacturing before. Snap hasn't, and the market is still underserved. Factory and field workers need their hands free. Specs could lay assembly steps right over the work. A CAD designer could see how a part fits into a larger machine. Someone could pull up a 3D model at full scale and measure it by hand.",
+                            "These tasks are short, so battery limits won't put customers off. Manufacturing also fits the business partnerships Snap is already working to form, and it doesn't depend on mass purchases.",
+                            "We weighed the counterarguments too. Manufacturing doesn't line up with Snap's other products. It doesn't match the software being built for Specs today. And other companies have tried manufacturing and failed."
                         ],
                         "images": [
                             {
@@ -676,10 +676,10 @@
                     {
                         "id": "impact",
                         "label": "Outcome",
-                        "title": "One clear market, and what it means for Snap",
+                        "title": "One market to build toward",
                         "paragraphs": [
-                            "We gave Snap one clear market to build toward. The implications for Snap: audience shifts, as Specs moves beyond Gen Z and Millennial consumers to business customers; meeting the demands of industry, so the product holds up to real factory and field use; new partnerships with the companies that make things; steering the industry, shaping how AR gets used at work before competitors do; and a larger monetary gain than individual subscriptions alone.",
-                            "To track whether it's working, we named these measures: sales, conversion after trials, reviews, return rates, subscribers, and new partnerships. More than anything, the capstone showed me how these strategy tools build on each other, each one narrowing the path until the answer was clear."
+                            "We gave Snap one clear market to build toward, and we laid out what that could mean. Specs would reach beyond Gen Z and Millennial consumers to business customers. The product would have to hold up to real factory and field use. Snap would gain new partnerships with the companies that make things. It could help shape how AR gets used at work before competitors do. And it could earn more than individual subscriptions bring in alone.",
+                            "To see whether it was working, we named six measures: sales, conversion after trials, reviews, return rates, subscribers, and new partnerships. The biggest thing I took from the capstone was how these strategy tools build on each other. Each one narrowed the path until the answer was clear."
                         ],
                         "images": [
                             {
