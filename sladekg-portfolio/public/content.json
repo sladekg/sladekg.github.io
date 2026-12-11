@@ -1149,7 +1149,7 @@
             "awards": 0,
             "impact": {
                 "value": null,
-                "description": "Commissioning engineers get a portable, standards-based way to tune governors and excitation systems with clearer approval steps, less subjective guesswork, and an HMI sponsors already trust for day-to-day work."
+                "description": "A portable tuner designed to give commissioning engineers a standards-based way to tune governors and excitation systems, with clear approval steps and less guesswork."
             },
             "case_study": {
                 "context": "L & S Electric, Inc. sponsored MSOE Team 14 to build PIDgen, a portable system that automates and optimizes PID tuning for hydro turbine-generator governors and excitation systems. Tuning is safety-critical work: an experienced engineer can spend up to three days on one plant, and poor tuning reduces grid stability, operational efficiency, and equipment life. The system uses reinforcement learning on a Jetson Orin Nano, plant IO through MATLAB and Simulink, and a web HMI that runs on local hardware without internet access, aligned with IEEE governor and excitation models.",
@@ -1178,8 +1178,8 @@
             "story": {
                 "eyebrow": "L & S Electric",
                 "tldr": [
-                    "I designed the HMI for PIDgen, an MSOE senior design project sponsored by L & S Electric. Tuning governor and excitation PID controllers on hydro plants is slow, subjective, and safety-critical work for electrical engineers.",
-                    "I interviewed engineers, built personas and user flows, and prototyped the interface in Figma against L & S HMI standards. Sponsors validated the UI as intuitive, clear, and easy to navigate. I learned how much industrial UX depends on role-based access, explicit approval before parameters go live, and weekly sponsor review."
+                    "For my MSOE senior design project, sponsored by L & S Electric, I designed the HMI for PIDgen. It's a portable system for tuning governor and excitation PID controllers at hydro plants. Today that tuning is slow, subjective, and safety-critical work for electrical engineers.",
+                    "I interviewed engineers, built personas and user flows, and prototyped the interface in Figma against L & S HMI standards. In sponsor reviews, the UI was described as intuitive, clear, and easy to navigate. I learned how much industrial UX depends on role-based access, clear approval before parameters go live, and weekly sponsor review."
                 ],
                 "facts": [
                     {
@@ -1192,15 +1192,15 @@
                     },
                     {
                         "label": "Timeline",
-                        "value": "MSOE CPE and UX senior design, Fall 2025 milestone through May 2026"
+                        "value": "MSOE CPE and UX senior design, Fall 2025 milestone through May 2026."
                     },
                     {
                         "label": "Tools",
-                        "value": "Figma, FigJam, Microsoft Loop, and L & S Electric HMI standards"
+                        "value": "Figma, FigJam, Microsoft Loop, and L & S Electric HMI standards."
                     },
                     {
                         "label": "Sponsor",
-                        "value": "L & S Electric, Inc. Advisor: Dr. Robert Turney"
+                        "value": "L & S Electric, Inc. Advisor: Dr. Robert Turney."
                     },
                     {
                         "label": "Presentation",
@@ -1213,8 +1213,8 @@
                         "label": "Background",
                         "title": "A portable tuner for hydro plants",
                         "paragraphs": [
-                            "L & S Electric sponsored MSOE Team 14 to design PIDgen, a portable system that automates and optimizes PID tuning for hydro turbine-generator governors and excitation systems. The architecture pairs reinforcement learning, plant IO, and a web HMI that runs on local hardware without internet access.",
-                            "I owned UX for the HMI commissioning engineers use to configure tuning, watch tests and Bode plots, and approve new PID parameters through a multi-step workflow."
+                            "L & S Electric sponsored MSOE Team 14 to design PIDgen, a portable system that automates and optimizes PID tuning for the governors and excitation systems on hydro turbine-generators. It combines reinforcement learning, plant IO, and a web HMI that runs on local hardware with no internet connection.",
+                            "I owned the UX for that HMI. Commissioning engineers use it to set up tuning, watch tests and Bode plots, and approve new PID parameters through a multi-step workflow."
                         ]
                     },
                     {
@@ -1222,8 +1222,8 @@
                         "label": "Problem",
                         "title": "Slow, subjective tuning with real consequences",
                         "paragraphs": [
-                            "Tuning proportional, integral, and derivative controllers for governors and excitation systems is critical but manual, subjective, and time-consuming. An experienced engineer can spend up to three days on one plant.",
-                            "Poor tuning reduces power grid stability, operational efficiency, and equipment life. L & S engineers need a repeatable process that still respects IEEE governor and excitation models and leaves an audit trail of what changed."
+                            "Tuning the proportional, integral, and derivative controllers for governors and excitation systems is critical work. It's also manual, subjective, and slow. An experienced engineer can spend up to three days on one plant.",
+                            "Poor tuning hurts power grid stability, operational efficiency, and equipment life. L & S engineers needed a repeatable process that still respects IEEE governor and excitation models and keeps an audit trail of what changed."
                         ],
                         "stats": [
                             {
@@ -1253,19 +1253,19 @@
                         "subsections": [
                             {
                                 "title": "Research and personas",
-                                "body": "I read L & S materials, interviewed electrical engineers in virtual focus groups, and defined four user groups with distinct access needs. Those conversations became personas and a user journey map I shared with the team so hardware, ML, and UI work stayed aligned."
+                                "body": "I read L & S materials and interviewed electrical engineers in virtual focus groups. From there I defined four user groups, each with different access needs. Those conversations turned into personas and a user journey map. I shared them with the team so the hardware, ML, and UI work stayed aligned."
                             },
                             {
                                 "title": "Flows and prototyping",
-                                "body": "I sketched configure screens with PID gain fields, help and accessibility controls, and governor versus exciter navigation in my notebook. I compared flyout, picker, and tab navigation before moving login, tuning, configuration, and help into Figma. I mapped HMI navigation and the physical tuning sequence, added Bode plots on the tuning pages after team review, and split hyperparameters into control parameters and turbine parameters when sponsors asked for clearer organization."
+                                "body": "I started in my notebook, sketching configure screens with PID gain fields, help and accessibility controls, and navigation between the governor and exciter. I compared flyout, picker, and tab navigation, then moved login, tuning, configuration, and help into Figma. I mapped the HMI navigation alongside the physical tuning sequence. After a team review, I added Bode plots to the tuning pages. When sponsors asked for clearer organization, I split the hyperparameters into control parameters and turbine parameters."
                             },
                             {
                                 "title": "Safety, access, and standards",
-                                "body": "I designed login tiers so qualification level controls what someone can do. Admin users can transfer tuned values automatically; engineering users can review guesses but must approve manual entry. I applied L & S HMI guidelines for contrast, button behavior, and minimal clutter, and avoided red and green as sole button colors so status stayed readable for color-blind users."
+                                "body": "I designed login tiers so a person's qualification level controls what they can do. Admin users can transfer tuned values automatically. Engineering users can review guesses, but they have to approve any manual entry. I followed the L & S HMI guidelines for contrast, button behavior, and minimal clutter. I also avoided using red and green as the only button colors, so status stays readable for color-blind users."
                             },
                             {
                                 "title": "Sponsor validation",
-                                "body": "I presented medium-fidelity prototypes in weekly sponsor sessions. Terry described the UI as intuitive, clear, and easy to navigate. I tracked requested changes in the system requirements document. For the Fall milestone we shared the capstone poster and prototypes with L & S stakeholders and MSOE faculty, and explained the project informally to people visiting the Milwaukee senior design showcase."
+                                "body": "I presented medium-fidelity prototypes in weekly sponsor sessions. Terry described the UI as intuitive, clear, and easy to navigate. I tracked requested changes in the system requirements document. For the Fall milestone, we shared the capstone poster and prototypes with L & S stakeholders and MSOE faculty. We also talked people through the project at the Milwaukee senior design showcase."
                             }
                         ]
                     },
@@ -1288,8 +1288,8 @@
                             }
                         ],
                         "paragraphs": [
-                            "PIDgen runs as four services: a Next.js orchestration layer, a reinforcement learning agent that proposes P, I, and D values, an IO service tied to MATLAB and Simulink, and a web HMI for visualization, configuration, tuning workflows, and audit trails.",
-                            "The HMI displays real-time test data, guides engineers through offline and online governor and exciter tuning sequences, and uses role-based access with a secure approval path before new parameters reach the plant. Hardware centers on a Jetson Orin Nano with analog IO that can speak industrial protocols such as Modbus."
+                            "PIDgen runs as four services. There's a Next.js orchestration layer, a reinforcement learning agent that proposes P, I, and D values, and an IO service tied to MATLAB and Simulink. The fourth is the web HMI, which handles visualization, configuration, tuning workflows, and audit trails.",
+                            "The HMI shows real-time test data and walks engineers through offline and online tuning sequences for the governor and exciter. Role-based access and a secure approval step come before any new parameters reach the plant. The hardware is built around a Jetson Orin Nano with analog IO that can speak industrial protocols like Modbus."
                         ]
                     },
                     {
@@ -1297,7 +1297,7 @@
                         "label": "Impact",
                         "title": "Handing PIDgen off to L & S",
                         "paragraphs": [
-                            "At the end of the project, we handed PIDgen off to L & S Electric. As far as I know, we delivered a fully functional product. L & S said they planned to implement it. I'm not sure what they've done with it since the handoff, or whether it's in use yet."
+                            "At the end of the project, we handed PIDgen off to L & S Electric. As far as I know, it was a fully functional product, and L & S said they planned to implement it. I don't know what they've done with it since, or whether it's in use yet."
                         ]
                     },
                     {
@@ -1305,19 +1305,10 @@
                         "label": "Reflections",
                         "title": "What I learned",
                         "paragraphs": [
-                            "I learned how to organize a team and stay on track over a long project.",
-                            "PIDgen was a 32-week senior design project that ran through my entire senior year.",
-                            "I worked with people in other fields, including computer engineers, software engineers, and computer scientists. My advisor was a computer engineer too.",
-                            "I did compliance testing against L & S Electric's HMI guidelines.",
-                            "I was the only UX person on the team, so I did the research and designed the full front end on my own.",
-                            "I had many meetings with sponsors and potential users of the product.",
-                            "I learned how to defend my design decisions. I had a reason for every choice I made.",
-                            "I kept the screens uncluttered because engineers need to find information quickly to tune efficiently and safely.",
-                            "Safety and accessibility were important considerations throughout.",
-                            "I thought a lot about security, especially who should have access to which parts of a tool that may be used to tune government and industry equipment.",
-                            "I learned how different disciplines work together to build a whole product. That will help as I start working in the industry, because UX designers talk with engineers regularly and often with other departments too.",
-                            "The project took at least 10 hours a week, which showed me what working on one project in a job might look like.",
-                            "I designed the whole front end myself, and I'm really proud of how it turned out. I think it's an accessible, easy-to-use product for the engineers and field testers. Seeing how much it could change tuning for them made me proud of the work."
+                            "PIDgen was a 32-week senior design project that ran through my whole senior year. It took at least 10 hours a week, which gave me a feel for what owning one project at a job might look like. I learned how to organize a team and keep it on track over that long a stretch.",
+                            "I was the only UX person on the team, so I did the research and designed the full front end on my own. I worked with computer engineers, software engineers, and computer scientists, and my advisor was a computer engineer too. Seeing how those fields fit together to build one product will help me in industry, where UX designers talk with engineers all the time and often with other departments too.",
+                            "I met often with sponsors and potential users. Those meetings taught me to defend my design decisions, because I had a reason for every choice. I kept the screens uncluttered so engineers could find information fast and tune efficiently and safely. I tested the design for compliance with L & S Electric's HMI guidelines. Safety and accessibility mattered the whole way through. I also thought hard about security, especially who should be able to reach which parts of a tool that may tune government and industry equipment.",
+                            "I'm really proud of how the front end turned out. I think it's accessible and easy to use for the engineers and field testers. Seeing how much it could change tuning for them is what made me proud of the work."
                         ]
                     }
                 ]
