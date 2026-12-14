@@ -273,11 +273,11 @@ export default function Home() {
               <span className="heading-period">.</span>
             </h2>
             <p className="about-intro">
-              Hi! I&apos;m Gabrielle Sladek, and I graduated from the UX program
-              at the Milwaukee School of Engineering. I focus on product design
-              and UX strategy. I like to lead, and I care about building real
-              connections with the people I work with and the people I design
-              for.
+              Hi! I&apos;m Gabrielle Sladek. I graduated from the Milwaukee
+              School of Engineering in May 2026 with a degree in User
+              Experience, and I focus on product design and UX strategy. I like
+              to lead, and I care about building real connections with the
+              people I work with and the people I design for.
             </p>
             <p className="about-detail">
               I was born and raised in northcentral Wisconsin. When I&apos;m
@@ -294,8 +294,12 @@ export default function Home() {
             <p className="about-detail">
               Sustainability and accessibility are what I care about most in
               user experience, and I bring both into the products I design.
-              I&apos;m creative, I communicate well, and I like working on a
-              team. Look through my projects to see how I work.
+              Most of my work so far has been industrial software built
+              alongside engineers. I spent about three years as the lead UX
+              designer and researcher on LS-ACT, a desktop app for L &amp; S
+              Electric, and I was the only UX designer on a six-person team for
+              PIDGen, my senior capstone. Look through my projects to see how I
+              work.
             </p>
             <a className="about-contact-link" href="#contact">
               Let&apos;s connect
