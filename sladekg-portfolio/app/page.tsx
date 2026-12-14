@@ -273,30 +273,29 @@ export default function Home() {
               <span className="heading-period">.</span>
             </h2>
             <p className="about-intro">
-              Hi there! My name is Gabrielle Sladek, and I am a UX program
-              graduate at the Milwaukee School of Engineering. I am a Product
-              Design and UX Strategy specialist, excelling in leadership and
-              striving to create personal connections with fellow workers and
-              consumers.
+              Hi! I&apos;m Gabrielle Sladek, and I graduated from the UX program
+              at the Milwaukee School of Engineering. I focus on product design
+              and UX strategy. I like to lead, and I care about building real
+              connections with the people I work with and the people I design
+              for.
             </p>
             <p className="about-detail">
-              I was born and raised in northcentral Wisconsin. In my free time
-              I enjoy reading, drawing, snowshoeing, knitting, exercising, and
-              baking.
+              I was born and raised in northcentral Wisconsin. When I&apos;m
+              not working, I&apos;m usually reading, drawing, snowshoeing,
+              knitting, exercising, or baking.
             </p>
             <p className="about-detail">
-              I recently obtained a minor in psychology as well as a minor in
-              technical communications. I have been driven through leadership
-              roles inside and outside of my college community. I am currently
-              a sister of the Alpha Omega Epsilon professional sorority, and a
-              Society of Women Engineers national member.
+              I recently earned minors in psychology and technical
+              communications. I&apos;ve taken on leadership roles both in and
+              outside my college community. I&apos;m a sister of Alpha Omega
+              Epsilon, a professional sorority, and a national member of the
+              Society of Women Engineers.
             </p>
             <p className="about-detail">
-              My passion for sustainability and accessibility in user
-              experience allows me to bring intuitive ideas to better products
-              in our society. My creativity and communication skills make me an
-              excellent candidate for team projects and jobs. Explore my
-              projects to learn more about me.
+              Sustainability and accessibility are what I care about most in
+              user experience, and I bring both into the products I design.
+              I&apos;m creative, I communicate well, and I like working on a
+              team. Look through my projects to see how I work.
             </p>
             <a className="about-contact-link" href="#contact">
               Let&apos;s connect
