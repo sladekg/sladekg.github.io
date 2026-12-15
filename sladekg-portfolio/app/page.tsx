@@ -275,14 +275,21 @@ export default function Home() {
             <p className="about-intro">
               Hi! I&apos;m Gabrielle Sladek. I graduated from the Milwaukee
               School of Engineering in May 2026 with a degree in User
-              Experience, and I focus on product design and UX strategy. I like
-              to lead, and I care about building real connections with the
-              people I work with and the people I design for.
+              Experience, and I focus on product design and UX strategy.
             </p>
             <p className="about-detail">
-              I was born and raised in northcentral Wisconsin. When I&apos;m
-              not working, I&apos;m usually reading, drawing, snowshoeing,
-              knitting, exercising, or baking.
+              My job experience so far has been in industrial software at L
+              &amp; S Electric, working alongside engineers. I spent about
+              three years as the lead UX designer and researcher on LS-ACT, a
+              desktop app for configuring and controlling hydro power excitation
+              systems. On PIDGen, my senior capstone, I was the only UX person
+              on a six-person team, and I did the research and designed the full
+              front end on my own.
+            </p>
+            <p className="about-detail">
+              Accessibility matters to me in this kind of work. On PIDGen, I
+              avoided using red and green as the only button colors, so status
+              stayed readable for color-blind users.
             </p>
             <p className="about-detail">
               I recently earned minors in psychology and technical
@@ -292,14 +299,10 @@ export default function Home() {
               Society of Women Engineers.
             </p>
             <p className="about-detail">
-              Sustainability and accessibility are what I care about most in
-              user experience, and I bring both into the products I design.
-              Most of my work so far has been industrial software built
-              alongside engineers. I spent about three years as the lead UX
-              designer and researcher on LS-ACT, a desktop app for L &amp; S
-              Electric, and I was the only UX designer on a six-person team for
-              PIDGen, my senior capstone. Look through my projects to see how I
-              work.
+              I was born and raised in northcentral Wisconsin. When I&apos;m
+              not working, I&apos;m usually reading, drawing, snowshoeing,
+              knitting, exercising, or baking. Look through my projects to see
+              how I work.
             </p>
             <a className="about-contact-link" href="#contact">
               Let&apos;s connect
